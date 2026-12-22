@@ -22,8 +22,8 @@ desenvolvido no Núcleo de Apoio à Pesquisa (NAP) do colégio.
 - **Os commits estão na conta do orientador.** As alterações discutidas nas reuniões foram implementadas e enviadas
   ao GitHub pela conta dele. Por isso o histórico do repositório não mostra a participação das estudantes e do
   estudante; ela está registrada nesta página e no diário de bordo do projeto.
-- **Uso de assistente de IA.** Parte do código e da documentação foi escrita com apoio do Claude (Anthropic), a
-  partir das decisões da equipe. Os commits feitos com esse apoio estão marcados com `Co-Authored-By: Claude`.
+- **Uso de assistentes de IA.** Parte do código e da documentação foi escrita com apoio de assistentes de IA — o
+  **Claude** (Anthropic) e, no início do projeto, o **Gemini** (Google) — a partir das decisões da equipe. Os commits feitos com esse apoio estão marcados com `Co-Authored-By: Claude`.
   A **primeira versão** (21/09/2026) também foi escrita pelo Claude, a partir de uma especificação (prompt) que as
   estudantes escreveram e corrigiram ([registro](docs/reunioes/2026-06-23.md)); esses primeiros commits foram
   enviados pelo site do GitHub e por isso não têm a marca.
@@ -40,6 +40,7 @@ commit no histórico do GitHub). As datas de reunião e os detalhes estão no di
 |---|---|---|
 | 29/04/2026 ([registro](docs/reunioes/2026-04-29.md)) | Início: projeto novo das estudantes (não é continuação do Minerva); definir o foco; estudar câncer de mama; levantar as bases de mamografia do TCIA (orientação da coorientadora, **Profa. Ada**) | Anterior ao repositório |
 | ~23/06/2026 ([registro](docs/reunioes/2026-06-23.md)) | Escrever e corrigir a especificação (prompt) da primeira versão do sistema, enviada ao Claude para escrever o código (trabalho da **Manuella**) | Base da primeira versão (21/09/2026) |
+| 26/06/2026 ([registro](docs/reunioes/2026-06-26.md)) | Primeira etapa prática com os dados: baixar do TCIA uma amostra de 10% das pacientes do CBIS-DDSM, sorteadas por paciente (trabalho da **Emanuelle**, com apoio do Gemini) | Anterior ao repositório; código em [`docs/historico/`](docs/historico/LEIAME.md) |
 | _[data]_ | Classificar patologia e tipo de achado com modelos separados por tipo de imagem (recorte, mamografia completa, duas vistas), em vez de só detectar anomalias, porque dizer ao médico que tipo de lesão é ajuda mais do que apontar que algo está errado (justificativa da **Raquel**, [registro](docs/reunioes/2026-06-23.md)) | 21/09/2026: primeira versão (`Add files via upload`, `d4cd65b` e seguintes) |
 | _[data]_ | Transformar o MARIA em ferramenta de **apoio à priorização** (não diagnóstico): probabilidade calibrada, incerteza, mapa de calor e aviso de imagem que não deve ser usada | 19/11/2026: `Saída calibrada, incerteza, prioridade, qualidade, mapas de calor e versão do modelo` (`74d09c1`) |
 | _[data]_ | Proteger dados de pacientes (LGPD) e analisar o desempenho por subgrupos | 19/11/2026: `LGPD, subgrupos, calibração local e testes automatizados` (`cdc77cc`) |
