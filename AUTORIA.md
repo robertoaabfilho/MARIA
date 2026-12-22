@@ -24,6 +24,9 @@ desenvolvido no Núcleo de Apoio à Pesquisa (NAP) do colégio.
   estudante; ela está registrada nesta página e no diário de bordo do projeto.
 - **Uso de assistente de IA.** Parte do código e da documentação foi escrita com apoio do Claude (Anthropic), a
   partir das decisões da equipe. Os commits feitos com esse apoio estão marcados com `Co-Authored-By: Claude`.
+  A **primeira versão** (21/09/2026) também foi escrita pelo Claude, a partir de uma especificação (prompt) que as
+  estudantes escreveram e corrigiram ([registro](docs/reunioes/2026-06-23.md)); esses primeiros commits foram
+  enviados pelo site do GitHub e por isso não têm a marca.
   O assistente escreveu e revisou código; as escolhas de pesquisa, a interpretação dos resultados e a decisão do
   que entra no projeto foram da equipe.
 - **Treinamento e testes** foram executados no equipamento do NAP do CMM.
@@ -36,6 +39,7 @@ commit no histórico do GitHub). As datas de reunião e os detalhes estão no di
 | Reunião | Decisão da equipe | Alterações no repositório |
 |---|---|---|
 | 29/04/2026 ([registro](docs/reunioes/2026-04-29.md)) | Início: projeto novo das estudantes (não é continuação do Minerva); definir o foco; estudar câncer de mama; levantar as bases de mamografia do TCIA (orientação da coorientadora, **Profa. Ada**) | Anterior ao repositório |
+| ~23/06/2026 ([registro](docs/reunioes/2026-06-23.md)) | Escrever e corrigir a especificação (prompt) da primeira versão do sistema, enviada ao Claude para escrever o código (trabalho da **Manuella**) | Base da primeira versão (21/09/2026) |
 | _[data]_ | Classificar patologia e tipo de achado com modelos separados por tipo de imagem (recorte, mamografia completa, duas vistas) | 21/09/2026: primeira versão (`Add files via upload`, `d4cd65b` e seguintes) |
 | _[data]_ | Transformar o MARIA em ferramenta de **apoio à priorização** (não diagnóstico): probabilidade calibrada, incerteza, mapa de calor e aviso de imagem que não deve ser usada | 19/11/2026: `Saída calibrada, incerteza, prioridade, qualidade, mapas de calor e versão do modelo` (`74d09c1`) |
 | _[data]_ | Proteger dados de pacientes (LGPD) e analisar o desempenho por subgrupos | 19/11/2026: `LGPD, subgrupos, calibração local e testes automatizados` (`cdc77cc`) |
