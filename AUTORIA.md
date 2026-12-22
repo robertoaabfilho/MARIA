@@ -41,10 +41,12 @@ commit no histórico do GitHub). As datas de reunião e os detalhes estão no di
 | _[data]_ | Permitir que o radiologista marque a lesão na tela | 19/11/2026: `Marcação de lesões pelo radiologista na tela` (`707ae7e`) |
 | _[data]_ | Receber exames direto do PACS do hospital | 19/11/2026: `Integração com PACS: nó DICOM (C-STORE)` (`fe82b0a`) |
 | _[data]_ | Planilha do médico mais simples, com o par CC/MLO definido pelo achado que o modelo prevê | 19/11/2026: `Planilha ...` (`b85f881`, `d47dba8`, `c894889`) |
-| _[data]_ | Adotar um codificador pré-treinado em mamografias (Mammo-CLIP) para densidade e patologia | 19–20/11/2026: `Patologia: adota o modelo...` (`2552fbd`), `Densidade: adota o codificador do Mammo-CLIP` (`af4ed14`) |
-| _[data]_ | Validar em uma base externa de mamografia digital (CMMD), sem usá-la no treino | 20/11/2026: `Patologia: recorte treinado com CBIS + CDD-CESM...; validação externa no CMMD` (`569fe28`) |
+| 19/11/2026 ([registro](docs/reunioes/2026-11-19.md)) | Dar ao modelo mais pistas no treino: formato e margem da lesão, tipo e distribuição das calcificações e sutileza como alvos auxiliares (proposta da **Emanuelle**) | 19/11/2026: `Patologia: adota o modelo treinado com atributos da lesão como alvos auxiliares` (`2552fbd`) |
+| 19/11/2026 ([registro](docs/reunioes/2026-11-19.md)) | Partir de uma rede que já viu mamografias (Mammo-CLIP): a patologia já usava; passou a valer também para a densidade (proposta da **Emanuelle**) | 20/11/2026: `Densidade: adota o codificador do Mammo-CLIP` (`af4ed14`) |
+| 19/11/2026 ([registro](docs/reunioes/2026-11-19.md)) | Treinar com mais dados (CDD-CESM) e validar em uma base externa de mamografia digital (CMMD), sem usá-la no treino (proposta da **Emanuelle**) | 20/11/2026: `Patologia: recorte treinado com CBIS + CDD-CESM...; validação externa no CMMD` (`569fe28`) |
 | _[data]_ | Combinar o MARIA com o GMIC (NYU) na prioridade da mama | 20/11/2026: `Prioridade da mama: híbrido GMIC (NYU, opcional) + MARIA` (`f0d4c8e`) |
 | _[data]_ | Permitir retreino com anotações do usuário, com modo sombra e aprovação | 20/11/2026: `Página Anotações e retreino...` (`784fbd3`) |
+| 03/12/2026 ([registro](docs/reunioes/2026-12-03.md)) | Histórico da paciente: uma "pasta" com os exames anteriores, porque a mamografia é exame de rotina (proposta da **Raquel**) | Em estudo (ainda não implementado) |
 
 ## A partir de agora
 
