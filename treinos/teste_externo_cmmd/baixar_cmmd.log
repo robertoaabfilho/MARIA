@@ -1,0 +1,39 @@
+1775 séries (22.9 GB)
+50/1775 séries | {'baixada': 50} | 3 min
+100/1775 séries | {'baixada': 100} | 10 min
+150/1775 séries | {'baixada': 150} | 16 min
+   D1-0430: tentativa 1 falhou (HTTPSConnectionPool(host='services.cancerimagingarchive.net', port=443): Read timed out. (read timeout=300))
+200/1775 séries | {'baixada': 200} | 23 min
+250/1775 séries | {'baixada': 250} | 25 min
+300/1775 séries | {'baixada': 300} | 26 min
+350/1775 séries | {'baixada': 350} | 27 min
+400/1775 séries | {'baixada': 400} | 28 min
+450/1775 séries | {'baixada': 450} | 30 min
+500/1775 séries | {'baixada': 500} | 33 min
+550/1775 séries | {'baixada': 550} | 34 min
+600/1775 séries | {'baixada': 600} | 36 min
+650/1775 séries | {'baixada': 650} | 39 min
+700/1775 séries | {'baixada': 700} | 48 min
+750/1775 séries | {'baixada': 750} | 51 min
+800/1775 séries | {'baixada': 800} | 53 min
+850/1775 séries | {'baixada': 850} | 54 min
+900/1775 séries | {'baixada': 900} | 55 min
+950/1775 séries | {'baixada': 950} | 56 min
+1000/1775 séries | {'baixada': 1000} | 57 min
+1050/1775 séries | {'baixada': 1050} | 58 min
+1100/1775 séries | {'baixada': 1100} | 59 min
+1150/1775 séries | {'baixada': 1150} | 60 min
+1200/1775 séries | {'baixada': 1200} | 61 min
+1250/1775 séries | {'baixada': 1250} | 62 min
+1300/1775 séries | {'baixada': 1300} | 63 min
+1350/1775 séries | {'baixada': 1350} | 65 min
+1400/1775 séries | {'baixada': 1400} | 67 min
+1450/1775 séries | {'baixada': 1450} | 69 min
+1500/1775 séries | {'baixada': 1500} | 71 min
+1550/1775 séries | {'baixada': 1550} | 74 min
+1600/1775 séries | {'baixada': 1600} | 83 min
+1650/1775 séries | {'baixada': 1650} | 88 min
+1700/1775 séries | {'baixada': 1700} | 90 min
+1750/1775 séries | {'baixada': 1750} | 92 min
+1775/1775 séries | {'baixada': 1775} | 92 min
+FIM {'baixada': 1775}

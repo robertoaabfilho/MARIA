@@ -28,3 +28,8 @@ modelo/modulo_gmic/
 
 # ---- modelos candidatos do retreino (modo sombra): pesos locais, não versionar ----
 modelo/candidato/
+
+# ---- treinos/: os resultados dos treinos e avaliações SÃO versionados (só texto: logs, json, csv) ----
+!treinos/**/resultados/
+treinos/**/*.npz
+treinos/**/*.png

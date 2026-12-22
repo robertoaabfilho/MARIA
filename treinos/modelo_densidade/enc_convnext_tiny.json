@@ -1,0 +1,41 @@
+{
+  "config": {
+    "nome": "enc_convnext_tiny",
+    "preproc": "padrao",
+    "amostragem": "nao",
+    "tam": 512,
+    "epocas": 12,
+    "lr": 0.0001,
+    "arquitetura": "convnext_tiny",
+    "dobras": 5,
+    "semente": 42,
+    "avaliar_teste": false,
+    "so_teste": false,
+    "dados": "/home/nap_07/MARIA/dados_deteccao",
+    "cbis": "/home/nap_07/CBIS_DDSM",
+    "cdd_xlsx": "/home/nap_07/MARIA/_para_apagar/cdd_cesm/Radiology-manual-annotations.xlsx"
+  },
+  "oof": {
+    "todas": {
+      "n": 2883,
+      "acc": 0.7141866111689212,
+      "kappa_ponderado": 0.6821589154160127,
+      "acc_densa_vs_nao": 0.858480749219563,
+      "sens_densidade4": 0.6619047619047619
+    },
+    "cbis": {
+      "n": 2356,
+      "acc": 0.7011884550084889,
+      "kappa_ponderado": 0.6874396371115814,
+      "acc_densa_vs_nao": 0.8662988115449916,
+      "sens_densidade4": 0.6923076923076923
+    },
+    "cdd_cesm": {
+      "n": 527,
+      "acc": 0.7722960151802657,
+      "kappa_ponderado": 0.5861247590427914,
+      "acc_densa_vs_nao": 0.8235294117647058,
+      "sens_densidade4": 0.26666666666666666
+    }
+  }
+}

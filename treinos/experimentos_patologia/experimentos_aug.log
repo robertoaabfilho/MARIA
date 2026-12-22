@@ -1,0 +1,3 @@
+=== sex. 13 nov 2026 14:56:24 -04 | aug=forte mixup=0 -> kfold_mc_aug_forte_mix0_512 ===
+=== sex. 13 nov 2026 18:27:25 -04 | aug=base mixup=0.4 -> kfold_mc_aug_base_mix0.4_512 ===
+=== sex. 13 nov 2026 19:37:50 -04 | aug=forte mixup=0.4 -> kfold_mc_aug_forte_mix0.4_512 ===

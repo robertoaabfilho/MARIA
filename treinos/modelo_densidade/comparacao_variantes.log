@@ -1,0 +1,5 @@
+variante         VAL kappa VAL dens4  VAL d×n | TESTE kappa TESTE dens4 TESTE d×n CDD kappa
+dens_base_512        0.705       68%    85.2% |       0.670         59%     86.1%     0.607
+dens_768             0.713       82%    85.5% |       0.681         76%     86.5%     0.617
+dens_512_peso2       0.681       80%    85.2% |       0.623         77%     84.1%     0.596
+dens_768_peso2       0.699       74%    85.5% |       0.672         68%     86.6%     0.568

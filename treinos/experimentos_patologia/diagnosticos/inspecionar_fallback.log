@@ -1,0 +1,30 @@
+================================================================================================
+POOL DE TREINO: 0 fallbacks em 2864 séries com imagem escolhida
+================================================================================================
+TESTE OFICIAL: 246 fallbacks em 950 séries com imagem escolhida
+   Tipo provável da imagem escolhida:
+       246  grande, não binária (parece MAMOGRAFIA INTEIRA)
+   Descrições (SeriesDescription) mais comuns nos fallbacks:
+       246  (vazia)
+
+   Exemplos (5 primeiras pastas): TODOS os arquivos da pasta e o que foi escolhido
+   - Calc-Test/MALIGNANT/1.3.6.1.4.1.9590.100.1.2.361584349611712293811818254201276987450
+       1-1.dcm        desc=(vazia)                                5296x2881  <== ESCOLHIDO
+       LICENSE: erro File is missing DICOM File Meta Information header or the 'DICM' prefix is missing from the header. Use force=True to force reading.
+   - Calc-Test/MALIGNANT/1.3.6.1.4.1.9590.100.1.2.88284694012167036205087761142037678527
+       1-1.dcm        desc=(vazia)                                5356x2656  <== ESCOLHIDO
+       LICENSE: erro File is missing DICOM File Meta Information header or the 'DICM' prefix is missing from the header. Use force=True to force reading.
+   - Calc-Test/MALIGNANT/1.3.6.1.4.1.9590.100.1.2.326195437211589328223065173782368630135
+       1-1.dcm        desc=(vazia)                                6421x3691  <== ESCOLHIDO
+       LICENSE: erro File is missing DICOM File Meta Information header or the 'DICM' prefix is missing from the header. Use force=True to force reading.
+   - Calc-Test/MALIGNANT/1.3.6.1.4.1.9590.100.1.2.189362349512179537916071128813181415730
+       1-1.dcm        desc=(vazia)                                4801x2371  <== ESCOLHIDO
+       LICENSE: erro File is missing DICOM File Meta Information header or the 'DICM' prefix is missing from the header. Use force=True to force reading.
+   - Calc-Test/MALIGNANT/1.3.6.1.4.1.9590.100.1.2.70338313312400398235888974672070546441
+       1-1.dcm        desc=(vazia)                                5281x2821  <== ESCOLHIDO
+       LICENSE: erro File is missing DICOM File Meta Information header or the 'DICM' prefix is missing from the header. Use force=True to force reading.
+================================================================================================
+Como ler:
+  - Muitos 'MAMOGRAFIA INTEIRA' ou 'MÁSCARA' entre os fallbacks do teste = o teste está recebendo
+    imagens que não são recortes; os números do teste de recorte ficam contaminados.
+  - 'RECORTE' = a descrição só estava vazia/diferente, e a escolha está correta.

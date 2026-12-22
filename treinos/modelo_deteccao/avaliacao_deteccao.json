@@ -1,0 +1,158 @@
+{
+  "detector_lesao": {
+    "limiar": 0.38676345348358154,
+    "CBIS teste (com lesão)": {
+      "n_imagens": 676,
+      "n_lesoes": 787,
+      "sensibilidade": 0.6327827191867853,
+      "fp_por_imagem": 0.841715976331361,
+      "froc": {
+        "0.25": 0.4548919949174079,
+        "0.5": 0.5692503176620076,
+        "1": 0.6454891994917408,
+        "2": 0.7255400254129606,
+        "4": 0.7992376111817027
+      }
+    },
+    "CDD teste (com lesão)": {
+      "n_imagens": 269,
+      "n_lesoes": 740,
+      "sensibilidade": 0.49324324324324326,
+      "fp_por_imagem": 0.8029739776951673,
+      "froc": {
+        "0.25": 0.2689189189189189,
+        "0.5": 0.38513513513513514,
+        "1": 0.5324324324324324,
+        "2": 0.6432432432432432,
+        "4": 0.7216216216216216
+      }
+    },
+    "CDD teste NORMAIS": {
+      "n": 131,
+      "fp_por_imagem": 0.9694656488549618,
+      "frac_normais_com_caixa": 0.4580152671755725
+    },
+    "por_densidade": {
+      "1": {
+        "sensibilidade": 0.6759259259259259,
+        "n_lesoes": 108,
+        "fp_img_lesao": 0.8860759493670886,
+        "fp_img_normal": null,
+        "n_normais": 0
+      },
+      "2": {
+        "sensibilidade": 0.5908221797323135,
+        "n_lesoes": 523,
+        "fp_img_lesao": 0.8498583569405099,
+        "fp_img_normal": 1.1282051282051282,
+        "n_normais": 39
+      },
+      "3": {
+        "sensibilidade": 0.5282714054927302,
+        "n_lesoes": 619,
+        "fp_img_lesao": 0.7797101449275362,
+        "fp_img_normal": 0.9873417721518988,
+        "n_normais": 79
+      },
+      "4": {
+        "sensibilidade": 0.5948717948717949,
+        "n_lesoes": 195,
+        "fp_img_lesao": 0.9440559440559441,
+        "fp_img_normal": 0.3333333333333333,
+        "n_normais": 12
+      },
+      "densa (3-4)": {
+        "sensibilidade": 0.5442260442260443,
+        "n_lesoes": 814,
+        "fp_img_lesao": 0.8278688524590164,
+        "fp_img_normal": 0.9010989010989011,
+        "n_normais": 91
+      },
+      "não densa (1-2)": {
+        "sensibilidade": 0.6053882725832013,
+        "n_lesoes": 631,
+        "fp_img_lesao": 0.8564814814814815,
+        "fp_img_normal": 1.1282051282051282,
+        "n_normais": 39
+      }
+    }
+  },
+  "detector_lesao_cdd": {
+    "limiar": 0.2727987766265869,
+    "CBIS teste (com lesão)": {
+      "n_imagens": 676,
+      "n_lesoes": 787,
+      "sensibilidade": 0.6543837357052097,
+      "fp_por_imagem": 1.0502958579881656,
+      "froc": {
+        "0.25": 0.4714104193138501,
+        "0.5": 0.576874205844981,
+        "1": 0.6480304955527318,
+        "2": 0.7217280813214739,
+        "4": 0.7890724269377383
+      }
+    },
+    "CDD teste (com lesão)": {
+      "n_imagens": 269,
+      "n_lesoes": 740,
+      "sensibilidade": 0.6378378378378379,
+      "fp_por_imagem": 1.304832713754647,
+      "froc": {
+        "0.25": 0.44594594594594594,
+        "0.5": 0.5148648648648648,
+        "1": 0.5945945945945946,
+        "2": 0.6810810810810811,
+        "4": 0.7581081081081081
+      }
+    },
+    "CDD teste NORMAIS": {
+      "n": 131,
+      "fp_por_imagem": 1.8015267175572518,
+      "frac_normais_com_caixa": 0.7557251908396947
+    },
+    "por_densidade": {
+      "1": {
+        "sensibilidade": 0.6481481481481481,
+        "n_lesoes": 108,
+        "fp_img_lesao": 0.9367088607594937,
+        "fp_img_normal": null,
+        "n_normais": 0
+      },
+      "2": {
+        "sensibilidade": 0.6730401529636711,
+        "n_lesoes": 523,
+        "fp_img_lesao": 1.093484419263456,
+        "fp_img_normal": 0.8974358974358975,
+        "n_normais": 39
+      },
+      "3": {
+        "sensibilidade": 0.6365105008077544,
+        "n_lesoes": 619,
+        "fp_img_lesao": 1.0695652173913044,
+        "fp_img_normal": 2.2278481012658227,
+        "n_normais": 79
+      },
+      "4": {
+        "sensibilidade": 0.6615384615384615,
+        "n_lesoes": 195,
+        "fp_img_lesao": 1.4615384615384615,
+        "fp_img_normal": 2.0,
+        "n_normais": 12
+      },
+      "densa (3-4)": {
+        "sensibilidade": 0.6425061425061425,
+        "n_lesoes": 814,
+        "fp_img_lesao": 1.1844262295081966,
+        "fp_img_normal": 2.197802197802198,
+        "n_normais": 91
+      },
+      "não densa (1-2)": {
+        "sensibilidade": 0.6687797147385103,
+        "n_lesoes": 631,
+        "fp_img_lesao": 1.0648148148148149,
+        "fp_img_normal": 0.8974358974358975,
+        "n_normais": 39
+      }
+    }
+  }
+}

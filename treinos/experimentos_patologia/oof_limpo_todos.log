@@ -1,0 +1,12 @@
+Imagens em comum: 2864 | de pacientes que também estão no teste oficial (removidas): 83 lesões / 31 pacientes | avaliadas: 2781
+
+================================================================================================
+modelo                 acc     AUC    sens   espec    ΔAUC vs referência [IC95%]
+------------------------------------------------------------------------------------------------
+recorte_antes        75.6%   0.832   73.1%   77.4%    (referência)
+recorte_final        76.3%   0.840   73.2%   78.5%    +0.0078 [+0.0010; +0.0144]
+contexto_antes       77.6%   0.851   63.3%   87.5%    +0.0183 [-0.0006; +0.0386]
+contexto_final_v1    78.9%   0.855   67.8%   86.7%    +0.0226 [+0.0031; +0.0428]
+================================================================================================
+baseline (tudo benigno): 58.8% | lesões: 2781 | pacientes: 1217
+IC incluindo 0 = não dá para afirmar diferença. Esta é a estimativa SEM vazamento para os treinos com teste extra.

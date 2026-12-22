@@ -1,0 +1,264 @@
+🖥️  cuda | controle | peso por atributo 0.0 | cabeças: forma(8), margem(5), tipo_calc(11), distrib(5), sutileza(5)
+   dobras de oof.csv: 2864 de 2864 imagens | treino extra: 704 imagens
+
+================================================================================
+ DOBRA 1: 2995 treino / 573 validação
+================================================================================
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+
+                                                                     
+   dobra 1 época  1: perda treino 0.901 | validação (EMA): acc  59.3%  AUC 0.593  sens  60.8%  espec  58.2%
+
+                                                                     
+   dobra 1 época  2: perda treino 0.882 | validação (EMA): acc  59.2%  AUC 0.603  sens  62.9%  espec  56.4%
+   dobra 1: encoder liberado a partir da época 3
+
+                                                                     
+   dobra 1 época  3: perda treino 0.737 | validação (EMA): acc  66.8%  AUC 0.723  sens  66.5%  espec  67.1%
+
+                                                                     
+   dobra 1 época  4: perda treino 0.672 | validação (EMA): acc  69.5%  AUC 0.769  sens  67.3%  espec  71.0%
+
+                                                                     
+   dobra 1 época  5: perda treino 0.646 | validação (EMA): acc  72.9%  AUC 0.794  sens  68.2%  espec  76.5%
+
+                                                                     
+   dobra 1 época  6: perda treino 0.626 | validação (EMA): acc  73.8%  AUC 0.807  sens  68.2%  espec  78.0%
+
+                                                                     
+   dobra 1 época  7: perda treino 0.602 | validação (EMA): acc  74.7%  AUC 0.819  sens  70.2%  espec  78.0%
+
+                                                                     
+   dobra 1 época  8: perda treino 0.596 | validação (EMA): acc  73.8%  AUC 0.820  sens  69.4%  espec  77.1%
+
+                                                                     
+   dobra 1 época  9: perda treino 0.591 | validação (EMA): acc  73.6%  AUC 0.818  sens  66.9%  espec  78.7%
+
+                                                                      
+   dobra 1 época 10: perda treino 0.580 | validação (EMA): acc  73.5%  AUC 0.819  sens  66.9%  espec  78.4%
+
+                                                                      
+   dobra 1 época 11: perda treino 0.563 | validação (EMA): acc  73.6%  AUC 0.818  sens  67.8%  espec  78.0%
+
+                                                                      
+   dobra 1 época 12: perda treino 0.570 | validação (EMA): acc  73.6%  AUC 0.820  sens  67.8%  espec  78.0%
+
+                                                                      
+   dobra 1 época 13: perda treino 0.549 | validação (EMA): acc  74.0%  AUC 0.821  sens  67.3%  espec  79.0%
+
+                                                                      
+   dobra 1 época 14: perda treino 0.549 | validação (EMA): acc  74.0%  AUC 0.822  sens  66.9%  espec  79.3%
+
+                                                                      
+   dobra 1 época 15: perda treino 0.550 | validação (EMA): acc  74.7%  AUC 0.823  sens  68.2%  espec  79.6%
+   ✔ dobra 1 (TTA): acc 74.9% AUC 0.835 | atributos: forma 8%, margem 33%, tipo_calc 14%, distrib 12%, sutileza 18% | 18.0 min
+
+================================================================================
+ DOBRA 2: 2995 treino / 573 validação
+================================================================================
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+
+                                                                     
+   dobra 2 época  1: perda treino 0.855 | validação (EMA): acc  62.5%  AUC 0.663  sens  48.1%  espec  72.6%
+
+                                                                     
+   dobra 2 época  2: perda treino 0.874 | validação (EMA): acc  63.4%  AUC 0.660  sens  63.7%  espec  63.1%
+   dobra 2: encoder liberado a partir da época 3
+
+                                                                     
+   dobra 2 época  3: perda treino 0.737 | validação (EMA): acc  67.2%  AUC 0.757  sens  63.7%  espec  69.6%
+
+                                                                     
+   dobra 2 época  4: perda treino 0.671 | validação (EMA): acc  72.9%  AUC 0.801  sens  72.6%  espec  73.2%
+
+                                                                     
+   dobra 2 época  5: perda treino 0.641 | validação (EMA): acc  74.7%  AUC 0.820  sens  72.6%  espec  76.2%
+
+                                                                     
+   dobra 2 época  6: perda treino 0.633 | validação (EMA): acc  75.9%  AUC 0.833  sens  72.2%  espec  78.6%
+
+                                                                     
+   dobra 2 época  7: perda treino 0.608 | validação (EMA): acc  77.5%  AUC 0.844  sens  73.0%  espec  80.7%
+
+                                                                     
+   dobra 2 época  8: perda treino 0.604 | validação (EMA): acc  77.5%  AUC 0.848  sens  73.0%  espec  80.7%
+
+                                                                     
+   dobra 2 época  9: perda treino 0.585 | validação (EMA): acc  78.4%  AUC 0.851  sens  73.0%  espec  82.1%
+
+                                                                      
+   dobra 2 época 10: perda treino 0.578 | validação (EMA): acc  78.9%  AUC 0.851  sens  75.1%  espec  81.5%
+
+                                                                      
+   dobra 2 época 11: perda treino 0.567 | validação (EMA): acc  78.7%  AUC 0.850  sens  73.8%  espec  82.1%
+
+                                                                      
+   dobra 2 época 12: perda treino 0.576 | validação (EMA): acc  78.0%  AUC 0.849  sens  71.7%  espec  82.4%
+
+                                                                      
+   dobra 2 época 13: perda treino 0.558 | validação (EMA): acc  78.0%  AUC 0.850  sens  72.6%  espec  81.8%
+
+                                                                      
+   dobra 2 época 14: perda treino 0.556 | validação (EMA): acc  77.3%  AUC 0.851  sens  70.9%  espec  81.8%
+
+                                                                      
+   dobra 2 época 15: perda treino 0.555 | validação (EMA): acc  77.8%  AUC 0.851  sens  72.2%  espec  81.8%
+   ✔ dobra 2 (TTA): acc 77.8% AUC 0.853 | atributos: forma 9%, margem 17%, tipo_calc 6%, distrib 15%, sutileza 17% | 17.6 min
+
+================================================================================
+ DOBRA 3: 2995 treino / 573 validação
+================================================================================
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+
+                                                                     
+   dobra 3 época  1: perda treino 0.886 | validação (EMA): acc  60.2%  AUC 0.639  sens  55.3%  espec  64.2%
+
+                                                                     
+   dobra 3 época  2: perda treino 0.856 | validação (EMA): acc  62.3%  AUC 0.647  sens  60.4%  espec  63.8%
+   dobra 3: encoder liberado a partir da época 3
+
+                                                                     
+   dobra 3 época  3: perda treino 0.734 | validação (EMA): acc  68.4%  AUC 0.759  sens  65.9%  espec  70.4%
+
+                                                                     
+   dobra 3 época  4: perda treino 0.681 | validação (EMA): acc  71.0%  AUC 0.800  sens  80.0%  espec  63.8%
+
+                                                                     
+   dobra 3 época  5: perda treino 0.649 | validação (EMA): acc  74.7%  AUC 0.819  sens  74.1%  espec  75.2%
+
+                                                                     
+   dobra 3 época  6: perda treino 0.636 | validação (EMA): acc  75.7%  AUC 0.826  sens  73.3%  espec  77.7%
+
+                                                                     
+   dobra 3 época  7: perda treino 0.621 | validação (EMA): acc  77.1%  AUC 0.832  sens  76.1%  espec  78.0%
+
+                                                                     
+   dobra 3 época  8: perda treino 0.604 | validação (EMA): acc  77.5%  AUC 0.838  sens  77.6%  espec  77.4%
+
+                                                                     
+   dobra 3 época  9: perda treino 0.595 | validação (EMA): acc  77.0%  AUC 0.840  sens  74.5%  espec  78.9%
+
+                                                                      
+   dobra 3 época 10: perda treino 0.587 | validação (EMA): acc  77.3%  AUC 0.838  sens  74.9%  espec  79.2%
+
+                                                                      
+   dobra 3 época 11: perda treino 0.576 | validação (EMA): acc  76.8%  AUC 0.838  sens  74.9%  espec  78.3%
+
+                                                                      
+   dobra 3 época 12: perda treino 0.569 | validação (EMA): acc  76.6%  AUC 0.838  sens  72.5%  espec  79.9%
+
+                                                                      
+   dobra 3 época 13: perda treino 0.562 | validação (EMA): acc  76.4%  AUC 0.839  sens  73.7%  espec  78.6%
+
+                                                                      
+   dobra 3 época 14: perda treino 0.561 | validação (EMA): acc  76.8%  AUC 0.839  sens  75.3%  espec  78.0%
+
+                                                                      
+   dobra 3 época 15: perda treino 0.560 | validação (EMA): acc  76.4%  AUC 0.840  sens  74.1%  espec  78.3%
+   ✔ dobra 3 (TTA): acc 76.4% AUC 0.848 | atributos: forma 8%, margem 17%, tipo_calc 8%, distrib 23%, sutileza 18% | 17.6 min
+
+================================================================================
+ DOBRA 4: 2995 treino / 573 validação
+================================================================================
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+
+                                                                     
+   dobra 4 época  1: perda treino 0.895 | validação (EMA): acc  59.7%  AUC 0.611  sens  46.6%  espec  68.7%
+
+                                                                     
+   dobra 4 época  2: perda treino 0.870 | validação (EMA): acc  59.3%  AUC 0.614  sens  59.0%  espec  59.6%
+   dobra 4: encoder liberado a partir da época 3
+
+                                                                     
+   dobra 4 época  3: perda treino 0.732 | validação (EMA): acc  67.5%  AUC 0.740  sens  62.8%  espec  70.8%
+
+                                                                     
+   dobra 4 época  4: perda treino 0.661 | validação (EMA): acc  69.3%  AUC 0.765  sens  73.5%  espec  66.4%
+
+                                                                     
+   dobra 4 época  5: perda treino 0.640 | validação (EMA): acc  70.2%  AUC 0.782  sens  70.5%  espec  69.9%
+
+                                                                     
+   dobra 4 época  6: perda treino 0.625 | validação (EMA): acc  69.5%  AUC 0.779  sens  67.5%  espec  70.8%
+
+                                                                     
+   dobra 4 época  7: perda treino 0.600 | validação (EMA): acc  69.1%  AUC 0.778  sens  67.5%  espec  70.2%
+
+                                                                     
+   dobra 4 época  8: perda treino 0.586 | validação (EMA): acc  69.6%  AUC 0.776  sens  69.7%  espec  69.6%
+
+                                                                     
+   dobra 4 época  9: perda treino 0.578 | validação (EMA): acc  69.1%  AUC 0.770  sens  68.8%  espec  69.3%
+
+                                                                      
+   dobra 4 época 10: perda treino 0.561 | validação (EMA): acc  69.5%  AUC 0.770  sens  68.4%  espec  70.2%
+
+                                                                      
+   dobra 4 época 11: perda treino 0.552 | validação (EMA): acc  69.6%  AUC 0.769  sens  67.1%  espec  71.4%
+
+                                                                      
+   dobra 4 época 12: perda treino 0.547 | validação (EMA): acc  68.8%  AUC 0.766  sens  66.2%  espec  70.5%
+
+                                                                      
+   dobra 4 época 13: perda treino 0.545 | validação (EMA): acc  68.6%  AUC 0.765  sens  65.0%  espec  71.1%
+
+                                                                      
+   dobra 4 época 14: perda treino 0.546 | validação (EMA): acc  69.1%  AUC 0.768  sens  66.7%  espec  70.8%
+
+                                                                      
+   dobra 4 época 15: perda treino 0.541 | validação (EMA): acc  68.1%  AUC 0.767  sens  65.4%  espec  69.9%
+   ✔ dobra 4 (TTA): acc 69.6% AUC 0.782 | atributos: forma 11%, margem 29%, tipo_calc 9%, distrib 23%, sutileza 20% | 17.6 min
+
+================================================================================
+ DOBRA 5: 2996 treino / 572 validação
+================================================================================
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+
+                                                                     
+   dobra 5 época  1: perda treino 0.852 | validação (EMA): acc  66.6%  AUC 0.706  sens  61.9%  espec  69.3%
+
+                                                                     
+   dobra 5 época  2: perda treino 0.883 | validação (EMA): acc  65.4%  AUC 0.710  sens  71.0%  espec  62.2%
+   dobra 5: encoder liberado a partir da época 3
+
+                                                                     
+   dobra 5 época  3: perda treino 0.737 | validação (EMA): acc  69.8%  AUC 0.809  sens  81.4%  espec  63.0%
+
+                                                                     
+   dobra 5 época  4: perda treino 0.675 | validação (EMA): acc  74.5%  AUC 0.842  sens  78.6%  espec  72.1%
+
+                                                                     
+   dobra 5 época  5: perda treino 0.646 | validação (EMA): acc  76.7%  AUC 0.856  sens  79.0%  espec  75.4%
+
+                                                                     
+   dobra 5 época  6: perda treino 0.631 | validação (EMA): acc  76.9%  AUC 0.861  sens  79.0%  espec  75.7%
+
+                                                                     
+   dobra 5 época  7: perda treino 0.612 | validação (EMA): acc  78.1%  AUC 0.859  sens  79.0%  espec  77.6%
+
+                                                                     
+   dobra 5 época  8: perda treino 0.597 | validação (EMA): acc  78.3%  AUC 0.858  sens  77.1%  espec  79.0%
+
+                                                                     
+   dobra 5 época  9: perda treino 0.589 | validação (EMA): acc  78.1%  AUC 0.861  sens  76.7%  espec  79.0%
+
+                                                                      
+   dobra 5 época 10: perda treino 0.583 | validação (EMA): acc  78.5%  AUC 0.862  sens  79.0%  espec  78.2%
+
+                                                                      
+   dobra 5 época 11: perda treino 0.566 | validação (EMA): acc  78.8%  AUC 0.864  sens  79.0%  espec  78.7%
+
+                                                                      
+   dobra 5 época 12: perda treino 0.561 | validação (EMA): acc  78.5%  AUC 0.862  sens  79.0%  espec  78.2%
+
+                                                                      
+   dobra 5 época 13: perda treino 0.560 | validação (EMA): acc  78.5%  AUC 0.861  sens  79.5%  espec  77.9%
+
+                                                                      
+   dobra 5 época 14: perda treino 0.557 | validação (EMA): acc  79.2%  AUC 0.862  sens  79.5%  espec  79.0%
+
+                                                                      
+   dobra 5 época 15: perda treino 0.558 | validação (EMA): acc  79.2%  AUC 0.861  sens  79.5%  espec  79.0%
+   ✔ dobra 5 (TTA): acc 78.8% AUC 0.870 | atributos: forma 4%, margem 17%, tipo_calc 14%, distrib 26%, sutileza 16% | 17.6 min
+
+💾 /home/nap_07/MARIA/arquivo_treino/modelo_patologia/resultados/controle

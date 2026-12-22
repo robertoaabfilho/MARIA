@@ -1,0 +1,27 @@
+📂 Varrendo /home/nap_07/CBIS_DDSM/cbis_ddsm_organizado (Calc-Test, Mass-Test) ...
+
+Resumo (grupo:classe):
+   Calc:A_sem_outro_arquivo_da_lesao                 320
+   ok                                                384
+
+=== EXEMPLOS Calc:A_sem_outro_arquivo_da_lesao ===
+  lesão Calc-Test_P_00466_LEFT_MLO_1
+    completa: 963868297656/1-1.dcm linhas x colunas = 4480 x 2936
+    recorte : 660521105447/1-1.dcm
+    na pasta: 1-1.dcm | PatientID=Calc-Test_P_00466_LEFT_MLO_1 | desc=cropped images | 265 x 305
+    na pasta: 1-2.dcm | PatientID=P_00466_LEFT_MLO_1.dcm | desc=None | 4480 x 2936
+  lesão Calc-Test_P_02420_RIGHT_CC_1
+    completa: 022240033258/00000001.dcm linhas x colunas = 6841 x 3691
+    recorte : 203106773626/1-1.dcm
+    na pasta: 1-1.dcm | PatientID=Calc-Test_P_02420_RIGHT_CC_1 | desc=cropped images | 617 x 749
+    na pasta: 1-2.dcm | PatientID=P_02420_RIGHT_CC_1.dcm | desc=None | 6841 x 3691
+  lesão Calc-Test_P_01419_LEFT_CC_1
+    completa: 322001901553/00000001.dcm linhas x colunas = 5491 x 3241
+    recorte : 823719145946/1-1.dcm
+    na pasta: 1-1.dcm | PatientID=Calc-Test_P_01419_LEFT_CC_1 | desc=cropped images | 278 x 437
+    na pasta: 1-2.dcm | PatientID=P_01419_LEFT_CC_1.dcm | desc=None | 5491 x 3241
+  lesão Calc-Test_P_01743_RIGHT_CC_1
+    completa: 420575162009/00000001.dcm linhas x colunas = 4576 x 1831
+    recorte : 083840976036/1-1.dcm
+    na pasta: 1-1.dcm | PatientID=Calc-Test_P_01743_RIGHT_CC_1 | desc=cropped images | 1473 x 921
+    na pasta: 1-2.dcm | PatientID=P_01743_RIGHT_CC_1.dcm | desc=None | 4576 x 1831

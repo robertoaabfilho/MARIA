@@ -1,0 +1,52 @@
+{
+ "ponte_cmmd": {
+  "imagens": 40,
+  "lado_certo": 40,
+  "dif_max": 9.536743161842054e-08,
+  "dif_media": 1.3022217898710914e-08
+ },
+ "imagens": {
+  "n": 1003,
+  "lado_detectado_certo": 0.9920239282153539
+ },
+ "mamas_com_lesao": {
+  "n": 248,
+  "malignas": 135,
+  "MARIA (anterior, caixas do radiologista)": [
+   0.8791,
+   0.8371,
+   0.9184
+  ],
+  "GMIC": [
+   0.748,
+   0.6862,
+   0.8064
+  ],
+  "híbrido": [
+   0.868,
+   0.8246,
+   0.9075
+  ],
+  "híbrido − MARIA": [
+   -0.0111,
+   -0.0411,
+   0.017
+  ],
+  "híbrido − GMIC": [
+   0.12,
+   0.0816,
+   0.1598
+  ],
+  "prioridade_alta_hibrido": {
+   "limite": 0.359,
+   "sens": 0.874,
+   "esp": 0.69
+  }
+ },
+ "todas_as_mamas_GMIC": {
+  "n": 566,
+  "malignas": 183,
+  "normais": 191,
+  "auc": 0.7782
+ }
+}

@@ -1,0 +1,37 @@
+
+=== SEGMENTAÇÕES: 2971 linhas ===
+colunas: ['#filename', 'file_size', 'file_attributes', 'region_count', 'region_id', 'region_shape_attributes', 'region_attributes']
+  '#filename': 1233 valores distintos | ex.: ['P1_L_CM_MLO.jpg', 'P1_L_DM_MLO.jpg']
+  'file_size': 1233 valores distintos | ex.: ['939216', '646195']
+  'file_attributes': {'{}': 2971}
+  'region_count': 17 valores distintos | ex.: ['1', '1']
+  'region_id': 39 valores distintos | ex.: ['0', '0']
+  'region_shape_attributes': 2451 valores distintos | ex.: ['{"name":"polygon","all_points_x":[350,423,1005,1109,1227,1241,1078,880,666,614,516,492,444,437,354,354,333,246,229,253,125,333,132,229,97,180,49,208,201,66,173,205,246,243,295,326,371,350],"all_points_y":[1179,1296,1560,1511,1324,1109,804,614,433,458,409,482,478,423,444,468,478,399,440,503,489,679,707,776,776,822,825,929,981,939,1068,1030,1054,1102,1133,1088,1120,1179]}', '{"name":"polygon","all_points_x":[353,413,1033,1137,1255,1269,1106,976,694,642,544,485,422,438,384,382,324,220,176,258,104,361,160,257,125,208,38,236,224,72,180,192,233,224,305,331,399,353],"all_points_y":[970,1087,1368,1319,1132,917,612,403,241,266,217,293,274,227,239,276,258,161,220,305,309,487,515,584,584,630,630,737,762,743,844,828,844,879,923,879,928,970]}']
+  'region_attributes': {'{}': 2971}
+primeiras linhas:
+   {'#filename': 'P1_L_CM_MLO.jpg', 'file_size': '939216', 'file_attributes': '{}', 'region_count': '1', 'region_id': '0', 'region_shape_attributes': '{"name":"polygon","all_points_x":[350,423,1005,1109,1227,1241,1078,880,666,614,5', 'region_attributes': '{}'}
+   {'#filename': 'P1_L_DM_MLO.jpg', 'file_size': '646195', 'file_attributes': '{}', 'region_count': '1', 'region_id': '0', 'region_shape_attributes': '{"name":"polygon","all_points_x":[353,413,1033,1137,1255,1269,1106,976,694,642,5', 'region_attributes': '{}'}
+   {'#filename': 'P2_L_CM_CC.jpg', 'file_size': '302172', 'file_attributes': '{}', 'region_count': '1', 'region_id': '0', 'region_shape_attributes': '{"name":"polygon","all_points_x":[550,533,412,345,278,13,18,542,631,689,712,591,', 'region_attributes': '{}'}
+
+=== ANOTAÇÕES: 3522 linhas ===
+colunas: ['Image_name', 'Patient_ID', 'Side', 'Type', 'Age', 'Breast density (ACR)', 'BIRADS', 'Findings', 'View', 'Tags', 'Machine', 'Pathology Classification/ Follow up', '_aba']
+  'Image_name': 2006 valores distintos | ex.: ['P1_L_DM_MLO', 'P1_L_CM_MLO']
+  'Patient_ID': 326 valores distintos | ex.: ['1', '1']
+  'Side': {'L': 1825, 'R': 1697}
+  'Type': {'DM': 1918, 'CESM': 1604}
+  'Age': 57 valores distintos | ex.: ['46', '46']
+  'Breast density (ACR)': {'C': 664, '_': 1433, 'B': 458, 'D': 89, 'A': 14}
+  'BIRADS': 14 valores distintos | ex.: ['4', '4']
+  'Findings': 448 valores distintos | ex.: ['Architectural distortion ', 'Heterogenous non mass enhancement ']
+  'View': {'MLO': 1775, 'CC': 1747}
+  'Tags': 375 valores distintos | ex.: ['suspicious, distortion', 'suspicious, non mass']
+  'Machine': {'1': 3308, '2': 214}
+  'Pathology Classification/ Follow up': {'Malignant': 1597, 'Benign': 1149, 'Normal': 776}
+  '_aba': {'all': 2006, 'mass_description': 310, 'distortion': 50, 'postoperative': 159, 'postneoajuvant chemotherapy': 8, 'asymmetry': 231, 'calcifications': 240, 'mass enhancement_description': 334, 'nonmass enhancement_description': 184}
+primeiras linhas:
+   {'Image_name': 'P1_L_DM_MLO', 'Patient_ID': '1', 'Side': 'L', 'Type': 'DM', 'Age': '46', 'Breast density (ACR)': 'C', 'BIRADS': '4', 'Findings': 'Architectural distortion ', 'View': 'MLO', 'Tags': 'suspicious, distortion', 'Machine': '1', 'Pathology Classification/ Follow up': 'Malignant', '_aba': 'all'}
+   {'Image_name': 'P1_L_CM_MLO', 'Patient_ID': '1', 'Side': 'L', 'Type': 'CESM', 'Age': '46', 'Breast density (ACR)': '_', 'BIRADS': '4', 'Findings': 'Heterogenous non mass enhancement ', 'View': 'MLO', 'Tags': 'suspicious, non mass', 'Machine': '1', 'Pathology Classification/ Follow up': 'Malignant', '_aba': 'all'}
+   {'Image_name': 'P2_R_DM_CC', 'Patient_ID': '2', 'Side': 'R', 'Type': 'DM', 'Age': '31', 'Breast density (ACR)': 'C', 'BIRADS': '3$2', 'Findings': 'Multiple equal density  masses$Benign macrocalcifications ', 'View': 'CC', 'Tags': 'benign, masses, macrocalcification', 'Machine': '2', 'Pathology Classification/ Follow up': 'Benign', '_aba': 'all'}
+
+=== IMAGENS em cdd_cesm/imagens: 2002 reconhecidas pelo padrão P<n>_<L|R>_<DM|CM>_<CC|MLO> | {'DM': 1001, 'CM': 1001}
+exemplos: ['Low energy images of CDD-CESM/Low energy images of CDD-CESM/P5_R_DM_CC.jpg', 'Low energy images of CDD-CESM/Low energy images of CDD-CESM/P266_R_DM_CC.jpg', 'Low energy images of CDD-CESM/Low energy images of CDD-CESM/P185_R_DM_MLO.jpg']

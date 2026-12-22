@@ -41,6 +41,7 @@ qualidade e regulatória em [`docs/`](docs/README.md).
 
 Limitações, subgrupos e detalhes: página "Sobre o modelo" do dashboard e [`docs/qualidade/model_card.md`](docs/qualidade/model_card.md).
 **Nenhum dado brasileiro** foi usado — veja o [protocolo proposto](docs/dados/protocolo_dados_brasileiros.md).
+Código de treino e de avaliação, com os logs e os resultados de cada etapa: [`treinos/`](treinos/LEIAME.md) (tabela "de onde vem cada número").
 
 ## Instalação
 

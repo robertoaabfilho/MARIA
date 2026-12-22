@@ -1,0 +1,41 @@
+{
+  "config": {
+    "nome": "enc_mammoclip_b2",
+    "preproc": "padrao",
+    "amostragem": "nao",
+    "tam": 512,
+    "epocas": 12,
+    "lr": 0.0001,
+    "arquitetura": "mammoclip_b2",
+    "dobras": 5,
+    "semente": 42,
+    "avaliar_teste": false,
+    "so_teste": false,
+    "dados": "/home/nap_07/MARIA/dados_deteccao",
+    "cbis": "/home/nap_07/CBIS_DDSM",
+    "cdd_xlsx": "/home/nap_07/MARIA/_para_apagar/cdd_cesm/Radiology-manual-annotations.xlsx"
+  },
+  "oof": {
+    "todas": {
+      "n": 2883,
+      "acc": 0.7360388484217829,
+      "kappa_ponderado": 0.7123779252302324,
+      "acc_densa_vs_nao": 0.8720083246618107,
+      "sens_densidade4": 0.719047619047619
+    },
+    "cbis": {
+      "n": 2356,
+      "acc": 0.7262308998302207,
+      "kappa_ponderado": 0.7196860635758244,
+      "acc_densa_vs_nao": 0.8811544991511036,
+      "sens_densidade4": 0.7461538461538462
+    },
+    "cdd_cesm": {
+      "n": 527,
+      "acc": 0.7798861480075902,
+      "kappa_ponderado": 0.6154283806013531,
+      "acc_densa_vs_nao": 0.8311195445920304,
+      "sens_densidade4": 0.36666666666666664
+    }
+  }
+}

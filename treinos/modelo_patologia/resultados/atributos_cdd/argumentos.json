@@ -1,0 +1,21 @@
+{
+ "nome": "atributos_cdd",
+ "peso_atributos": "0.1",
+ "peso_achado": "0.2",
+ "pesos": "/home/nap_07/MARIA/_para_apagar/Pre-trained-checkpoints/b2-model-best-epoch-10.tar",
+ "cache": "/home/nap_07/MARIA/_para_apagar/kfold_v2/cache_treino_512_2864.npz",
+ "treino_extra": "[PosixPath('/home/nap_07/MARIA/_para_apagar/recortes_teste_512_1.00.npz'), PosixPath('dados/cdd_recortes_512.npz')]",
+ "folds_de": "/home/nap_07/MARIA/_para_apagar/kfold_mc_recorte_512_final/oof.csv",
+ "epocas": "15",
+ "epocas_congeladas": "2",
+ "batch_size": "16",
+ "lr_encoder": "5e-05",
+ "lr_cabeca": "0.0005",
+ "weight_decay": "0.01",
+ "suavizacao": "0.1",
+ "ema": "0.998",
+ "dropout": "0.3",
+ "dobras": "1,2,3,4,5",
+ "rapido": "False",
+ "retomar": "True"
+}

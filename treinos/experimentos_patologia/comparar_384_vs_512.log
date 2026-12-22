@@ -1,0 +1,17 @@
+Imagens em comum nos três arquivos: 2864
+
+====================================================================================================
+OUT-OF-FOLD, mesmas imagens (limiar 0,5)
+====================================================================================================
+   ResNet-50 atual                    acc  74.1%  AUC 0.803  sens(pequenos)  47.1%  | acc por dobra: 74.7 75.4 73.1 70.0 77.4
+   MARIA v2                           acc  75.7%  AUC 0.834  sens(pequenos)  50.8%  | acc por dobra: 74.0 76.4 77.3 70.0 80.6
+   Mammo-CLIP ajuste                  acc  75.6%  AUC 0.829  sens(pequenos)  45.4%  | acc por dobra: 75.4 77.5 75.0 72.3 77.6
+   Mammo-CLIP + v2 (média)            acc  76.0%  AUC 0.835  sens(pequenos)  46.6%  | acc por dobra: 73.8 76.8 78.0 71.4 79.9
+   Mammo-CLIP + v2 + ResNet (média)   acc  76.5%  AUC 0.840  sens(pequenos)  48.3%  | acc por dobra: 76.3 78.5 76.8 70.3 80.8
+
+Diferença com IC 95% (bootstrap pareado por paciente; se o IC inclui 0, não dá para afirmar melhora):
+   Mammo-CLIP ajuste − MARIA v2:  Δacc -0.10 pts [-1.32; +1.06]   ΔAUC -0.0047 [-0.0116; +0.0019]
+   Mammo-CLIP ajuste − ResNet-50 atual:  Δacc +1.43 pts [-0.35; +3.31]   ΔAUC +0.0259 [+0.0117; +0.0402]
+   Mammo-CLIP + v2 (média) − Mammo-CLIP ajuste:  Δacc +0.42 pts [-0.49; +1.29]   ΔAUC +0.0061 [+0.0028; +0.0097]
+   Mammo-CLIP + v2 + ResNet (média) − Mammo-CLIP ajuste:  Δacc +0.98 pts [-0.07; +2.05]   ΔAUC +0.0110 [+0.0049; +0.0172]
+====================================================================================================

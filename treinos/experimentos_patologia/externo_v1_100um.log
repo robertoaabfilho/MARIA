@@ -1,0 +1,24 @@
+🖥️  cuda | 435 lesões externas
+
+==========================================================================================
+
+--- PRIMÁRIA — lesões que cabem na janela padrão: n=246 lesões | pacientes 132 | malignas 94 (38.2%) | baseline 61.8% ---
+modelo        AUC   IC95%              acc@0,5   sens    espec
+recorte     0.896   [0.844; 0.941]     76.4%   88.3%   69.1%
+contexto    0.797   [0.723; 0.858]     75.2%   40.4%   96.7%
+ΔAUC (contexto − recorte) = -0.098  IC95% [-0.167; -0.037]  -> contexto PIOR (IC exclui 0)
+
+--- SECUNDÁRIA — TODAS AS LESÕES: n=435 lesões | pacientes 199 | malignas 241 (55.4%) | baseline 55.4% ---
+modelo        AUC   IC95%              acc@0,5   sens    espec
+recorte     0.823   [0.776; 0.871]     76.1%   88.8%   60.3%
+contexto    0.794   [0.746; 0.839]     58.2%   27.0%   96.9%
+ΔAUC (contexto − recorte) = -0.029  IC95% [-0.086; +0.025]  -> sem diferença demonstrável (IC inclui 0)
+
+--- SECUNDÁRIA — só imagens com uma região (rótulo sem ambiguidade): n=146 lesões | pacientes 84 | malignas 63 (43.2%) | baseline 56.8% ---
+modelo        AUC   IC95%              acc@0,5   sens    espec
+recorte     0.909   [0.852; 0.956]     73.3%   93.7%   57.8%
+contexto    0.775   [0.675; 0.869]     67.8%   31.7%   95.2%
+ΔAUC (contexto − recorte) = -0.133  IC95% [-0.219; -0.044]  -> contexto PIOR (IC exclui 0)
+==========================================================================================
+Lembrete: o critério era ΔAUC > 0 com IC excluindo 0. Se o IC incluir 0, o contexto NÃO é adotado como melhor;
+AUC baixa para os dois modelos indica diferença de domínio (escala do pixel, fabricante), não só do contexto.

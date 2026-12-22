@@ -1,0 +1,5 @@
+Exemplos aleatórios do CBIS-DDSM e do CDD-CESM, prontos para: python3 maria_v3.py --pasta <esta pasta>
+gabarito.csv traz o rótulo verdadeiro; o maria_v3 NÃO o usa (só os PNG).
+- CBIS-DDSM: os modelos finais viram essas lesões no treino -> demonstração, não medida de desempenho.
+- CDD-CESM: recorte da caixa da segmentação (+15% de margem), ampliado x2.00 (pixel suposto de 100 µm). Nunca visto no treino.
+- O limiar 0,5 foi calibrado no CBIS-DDSM; no CDD-CESM a sensibilidade/especificidade se deslocam.

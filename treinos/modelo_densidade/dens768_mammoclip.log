@@ -1,0 +1,28 @@
+treino: 2586 imagens | por densidade [308, 996, 912, 370]
+validacao: 297 imagens | por densidade [36, 117, 94, 50]
+teste: 1050 imagens | por densidade [79, 392, 424, 155]
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+época  1/15  perda 1.2433  val acc 60.3%  kappa 0.531  densa×não 73.1%  sens.dens4 52%  (161s)  *salvo*
+época  2/15  perda 0.9239  val acc 67.7%  kappa 0.647  densa×não 82.8%  sens.dens4 58%  (154s)  *salvo*
+época  3/15  perda 0.8521  val acc 74.7%  kappa 0.725  densa×não 83.8%  sens.dens4 86%  (155s)  *salvo*
+época  4/15  perda 0.8145  val acc 63.6%  kappa 0.619  densa×não 81.5%  sens.dens4 60%  (156s)
+época  5/15  perda 0.7679  val acc 68.4%  kappa 0.652  densa×não 82.5%  sens.dens4 56%  (156s)
+época  6/15  perda 0.7221  val acc 72.7%  kappa 0.701  densa×não 84.8%  sens.dens4 70%  (156s)
+época  7/15  perda 0.6902  val acc 74.1%  kappa 0.706  densa×não 84.2%  sens.dens4 74%  (155s)
+época  8/15  perda 0.6603  val acc 74.4%  kappa 0.716  densa×não 87.5%  sens.dens4 62%  (155s)
+época  9/15  perda 0.6379  val acc 75.8%  kappa 0.729  densa×não 85.2%  sens.dens4 78%  (156s)  *salvo*
+época 10/15  perda 0.6155  val acc 73.4%  kappa 0.705  densa×não 85.2%  sens.dens4 68%  (155s)
+época 11/15  perda 0.5935  val acc 74.1%  kappa 0.708  densa×não 85.9%  sens.dens4 68%  (156s)
+época 12/15  perda 0.5986  val acc 76.1%  kappa 0.733  densa×não 85.5%  sens.dens4 88%  (155s)  *salvo*
+época 13/15  perda 0.5677  val acc 75.1%  kappa 0.721  densa×não 85.9%  sens.dens4 74%  (155s)
+época 14/15  perda 0.5620  val acc 75.1%  kappa 0.722  densa×não 85.9%  sens.dens4 76%  (157s)
+época 15/15  perda 0.5501  val acc 75.1%  kappa 0.722  densa×não 85.9%  sens.dens4 76%  (155s)
+teste: acc 0.746, kappa_ponderado 0.703, acc_densa_vs_nao 0.880, sens_densidade4 0.748 (n=1050)
+teste_cbis: acc 0.724, kappa_ponderado 0.710, acc_densa_vs_nao 0.884, sens_densidade4 0.829 (n=674)
+teste_cdd: acc 0.785, kappa_ponderado 0.649, acc_densa_vs_nao 0.872, sens_densidade4 0.500 (n=376)
+matriz de confusão do teste (linhas = verdade 1-4, colunas = previsto 1-4):
+[[ 51  26   0   2]
+ [ 32 289  66   5]
+ [  1  49 327  47]
+ [  0   3  36 116]]
+Pesos: /home/nap_07/MARIA/arquivo_treino/modelo_densidade/dens768_mammoclip.pth

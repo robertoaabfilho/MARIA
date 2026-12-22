@@ -1,0 +1,22 @@
+codificador         conjunto    kappa  densa×não  sens D  (n, nº de D)
+enc_resnet50        todas       0.684      85.5%     69%  (2883, 420)
+enc_resnet50        filme       0.696      86.7%     72%  (2356, 390)
+enc_resnet50        digital     0.540      80.1%     27%  (527, 30)
+enc_mammoclip_b2    todas       0.712      87.2%     72%  (2883, 420)
+enc_mammoclip_b2    filme       0.720      88.1%     75%  (2356, 390)
+enc_mammoclip_b2    digital     0.615      83.1%     37%  (527, 30)
+enc_convnext_tiny   todas       0.682      85.8%     66%  (2883, 420)
+enc_convnext_tiny   filme       0.687      86.6%     69%  (2356, 390)
+enc_convnext_tiny   digital     0.586      82.4%     27%  (527, 30)
+
+Diferença contra o controle (IC 95%, bootstrap por paciente):
+   enc_mammoclip_b2     kappa    todas    Δ +0.028 [+0.009; +0.048]
+   enc_mammoclip_b2     sens_d4  todas    Δ +0.031 [-0.007; +0.072]
+   enc_mammoclip_b2     kappa    digital  Δ +0.072 [+0.000; +0.143]
+   enc_mammoclip_b2     sens_d4  digital  Δ +0.099 [+0.000; +0.195]
+   -> enc_mammoclip_b2: ATENDE o critério
+   enc_convnext_tiny    kappa    todas    Δ -0.002 [-0.021; +0.017]
+   enc_convnext_tiny    sens_d4  todas    Δ -0.026 [-0.063; +0.012]
+   enc_convnext_tiny    kappa    digital  Δ +0.045 [-0.019; +0.106]
+   enc_convnext_tiny    sens_d4  digital  Δ -0.002 [-0.120; +0.091]
+   -> enc_convnext_tiny: não atende o critério

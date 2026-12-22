@@ -1,0 +1,104 @@
+===== 1) ponte + CDD-CESM (2026-11-20 20:45:24)
+etapa 0: {'imagens': 40, 'lado_certo': 40, 'dif_max': 9.536743161842054e-08, 'dif_media': 1.3022217898710914e-08}
+   200/1003 | 1.4 min
+   400/1003 | 2.8 min
+   600/1003 | 4.1 min
+   800/1003 | 5.2 min
+   1000/1003 | 6.4 min
+{
+ "ponte_cmmd": {
+  "imagens": 40,
+  "lado_certo": 40,
+  "dif_max": 9.536743161842054e-08,
+  "dif_media": 1.3022217898710914e-08
+ },
+ "imagens": {
+  "n": 1003,
+  "lado_detectado_certo": 0.9920239282153539
+ },
+ "mamas_com_lesao": {
+  "n": 248,
+  "malignas": 135,
+  "MARIA (anterior, caixas do radiologista)": [
+   0.8791,
+   0.8371,
+   0.9184
+  ],
+  "GMIC": [
+   0.748,
+   0.6862,
+   0.8064
+  ],
+  "híbrido": [
+   0.868,
+   0.8246,
+   0.9075
+  ],
+  "híbrido − MARIA": [
+   -0.0111,
+   -0.0411,
+   0.017
+  ],
+  "híbrido − GMIC": [
+   0.12,
+   0.0816,
+   0.1598
+  ],
+  "prioridade_alta_hibrido": {
+   "limite": 0.359,
+   "sens": 0.874,
+   "esp": 0.69
+  }
+ },
+ "todas_as_mamas_GMIC": {
+  "n": 566,
+  "malignas": 183,
+  "normais": 191,
+  "auc": 0.7782
+ }
+}
+===== 2) maria.py nos exemplos, com o GMIC (2026-11-20 20:52:24)
+   pareamento CC + MLO pelo achado previsto: 3 par(es); 8 recorte(s)/grupo(s) -> 5 lesão(ões)
+
+🔎 Diagnosticando...
+  x = torch.from_numpy(tela).float().div_(255.0).view(1, 1, MC_TELA, MC_TELA)
+   prioridade da mama pelo híbrido GMIC + MARIA: 6 mama(s)
+   densidade: 3 informada(s) pelo usuário, 3 mama(s) inferida(s) pelo modelo
+
+💾 Resultado salvo em: /home/nap_07/MARIA/treinos/comparacao_gmic/resultados/exemplos_com_gmic.csv
+
+====================================================================================================================================
+AMOSTRA                     PRIORIDADE    P(CAL.)  QUALIDADE  ORIGEM DA LESÃO         PATOLOGIA    ACHADO             DENSIDADE
+------------------------------------------------------------------------------------------------------------------------------------
+P_00066_esquerdo_massa      alta          0.8842   ok         recorte fornecido       Maligno      Massa/Nódulo       4 (inferida pelo modelo)
+P_00118_direito_massa       alta          0.8997   ok         recorte fornecido       Maligno      Massa/Nódulo       1 (informada pelo usuário)
+pacienteA_esquerdo_cc       alta          0.8441   atenção    recorte fornecido       Maligno      Massa/Nódulo       3 (informada pelo usuário)
+pacienteA_esquerdo_mlo      alta          0.7635   atenção    recorte fornecido       Maligno      Microcalcificação  3 (informada pelo usuário)
+pacienteB_esquerdo_calcifi… baixa         0.0559   ok         recorte fornecido       Benigno      Microcalcificação  3 (inferida pelo modelo)
+P_00066_esquerdo_cc_usuari… alta          0.6570   atenção    marcada pelo usuário    Maligno      Massa/Nódulo       4 (inferida pelo modelo)
+P_00066_esquerdo_cc_modelo1 alta          0.6003   atenção    detectada pelo modelo   Maligno      Microcalcificação  4 (inferida pelo modelo)
+P_00066_esquerdo_mlo        alta          N/D      ok         nenhuma lesão encontrad sem lesão de —                  4 (inferida pelo modelo)
+P_00118_direito_cc_modelo1  alta          0.9958   ok         detectada pelo modelo   Maligno      Massa/Nódulo       1 (informada pelo usuário)
+P_00118_direito_mlo_modelo1 alta          0.9483   ok         detectada pelo modelo   Maligno      Massa/Nódulo       1 (informada pelo usuário)
+P_00127_direito_cc_usuario1 alta          0.7908   ok         marcada pelo usuário    Maligno      Microcalcificação  3 (inferida pelo modelo)
+P_00127_direito_mlo_usuari… alta          0.5473   atenção    marcada pelo usuário    Maligno      Microcalcificação  3 (inferida pelo modelo)
+P_00127_direito_mlo_modelo1 alta          0.4163   atenção    detectada pelo modelo   Maligno      Microcalcificação  3 (inferida pelo modelo)
+P_00127_direito_mlo_modelo2 alta          0.4533   atenção    detectada pelo modelo   Maligno      Microcalcificação  3 (inferida pelo modelo)
+P_00127_direito_mlo_modelo3 alta          0.5901   atenção    detectada pelo modelo   Maligno      Microcalcificação  3 (inferida pelo modelo)
+pacienteA_esquerdo_cc_usua… alta          0.5750   atenção    marcada pelo usuário    Maligno      Massa/Nódulo       3 (informada pelo usuário)
+pacienteA_esquerdo_cc_mode… alta          0.5520   atenção    detectada pelo modelo   Maligno      Massa/Nódulo       3 (informada pelo usuário)
+pacienteA_esquerdo_mlo_usu… alta          0.5159   atenção    marcada pelo usuário    Maligno      Microcalcificação  3 (informada pelo usuário)
+pacienteA_esquerdo_mlo_mod… alta          0.5598   atenção    detectada pelo modelo   Maligno      Microcalcificação  3 (informada pelo usuário)
+pacienteB_esquerdo_cc_mode… baixa         0.0492   ok         detectada pelo modelo   Benigno      Microcalcificação  3 (inferida pelo modelo)
+pacienteB_esquerdo_cc_mode… baixa         0.1670   ok         detectada pelo modelo   Benigno      Microcalcificação  3 (inferida pelo modelo)
+pacienteB_esquerdo_cc_mode… baixa         0.0503   ok         detectada pelo modelo   Benigno      Microcalcificação  3 (inferida pelo modelo)
+pacienteB_esquerdo_mlo_mod… baixa         0.2069   atenção    detectada pelo modelo   Benigno      Microcalcificação  3 (inferida pelo modelo)
+pacienteB_esquerdo_mlo_mod… baixa         0.0377   ok         detectada pelo modelo   Benigno      Microcalcificação  3 (inferida pelo modelo)
+pacienteB_esquerdo_mlo_mod… baixa         0.0345   ok         detectada pelo modelo   Benigno      Microcalcificação  3 (inferida pelo modelo)
+pacienteC_direito_cc_model… média         0.3506   atenção    detectada pelo modelo   Benigno      Microcalcificação  4 (informada pelo usuário)
+pacienteC_direito_cc_model… média         0.0421   ok         detectada pelo modelo   Benigno      Massa/Nódulo       4 (informada pelo usuário)
+====================================================================================================================================
+===== 3) testes (com os lentos) (2026-11-20 20:53:26)
+..............................                                           [100%]
+30 passed in 82.97s (0:01:22)
+===== fim (2026-11-20 20:54:50)

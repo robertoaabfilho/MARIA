@@ -1,0 +1,46 @@
+/home/nap_07/tcia_env/lib/python3.14/site-packages/timm/models/_factory.py:230: UserWarning: Mapping deprecated model name tf_efficientnet_b2_ns to current tf_efficientnet_b2.ns_jft_in1k.
+  model = create_fn(
+/home/nap_07/tcia_env/lib/python3.14/site-packages/timm/models/_factory.py:230: UserWarning: Mapping deprecated model name tf_efficientnet_b5_ns to current tf_efficientnet_b5.ns_jft_in1k.
+  model = create_fn(
+Tipo: dict
+Chaves de topo: ['model', 'optimizer', 'scheduler', 'config', 'epoch', 'train_loss']
+  [config] {'base': {'period': 'n', 'resume_training': False, 'epoch_to_start': 0, 'train_fast': False, 'fold': 0, 'seed': 10, 'amp': True, 'mean': 0.3089279, 'std': 0.25053555408335154, 'image_size_h': 1520, 'image_size_w': 912, 'text_max_length': 256, 'loss_best': 'contrastive', 'data_frac': 1.0, 'zs_prompts': {'upmc': ['birads category 0', 'birads category 1', 'birads category 2'], 'rsna': ['no malignancy', 'malignancy']}, 'output': {'args_path': '/ocean/projects/asc170022p/shg121/PhD/Breast-CLIP/src/codebase/outputs/upmc_clip/b2_detector_period_n', 'checkpoint': '/ocean/projects/asc170022p/shg121/PhD/Breast-CLIP/src/codebase/outputs/upmc_clip/b2_detector_period_n/checkpoints/', 'tensorboard': '/ocean/projects/asc170022p/shg121/PhD/Breast-CLIP/src/codebase/outputs/upmc_clip/b2_detector_period_n/tensorboard/'}}, 'data_train': {'upmc_wo_period': {'name': 'upmc', 'data_type': 'imagetext', 'data_dir': '/ocean/projects/asc170022p/shg121/PhD/RSNA_Breast_Imaging/Dataset', 'img_dir': 'External/UPMC/DICOM/images_png_CC_MLO', 'data_path': 'External/UPMC/upmc_breast_clip_without_period_lower_case.csv', 'text_max_length': 256, 'data_frac': 1.0}}, 'data_zs': {'upmc_zs': {'name': 'upmc', 'data_type': 'image_classification', 'data_dir': '/ocean/projects/asc170022p/shg121/PhD/RSNA_Breast_Imaging/Dataset', 'img_dir': 'External/UPMC/DICOM/images_png_CC_MLO', 'data_path': 'External/UPMC/upmc_dicom_consolidated_final_folds_BIRADS_num_1_report.csv', 'text_max_length': 256, 'data_frac': 1.0, 'label_col':  ...
+  [epoch] 10
+
+Pesos no estado: 711
+Prefixos mais comuns:
+   image_encoder._blocks                              494
+   text_encoder.text_encoder                          200
+   image_encoder._bn0                                 5
+   image_encoder._bn1                                 5
+   image_projection.projection                        2
+   text_projection.projection                         2
+   logit_scale                                        1
+   image_encoder._conv_stem                           1
+   image_encoder._conv_head                           1
+
+Primeiras 12 chaves:
+   logit_scale ()
+   image_encoder._conv_stem.weight (32, 3, 3, 3)
+   image_encoder._bn0.weight (32,)
+   image_encoder._bn0.bias (32,)
+   image_encoder._bn0.running_mean (32,)
+   image_encoder._bn0.running_var (32,)
+   image_encoder._bn0.num_batches_tracked ()
+   image_encoder._blocks.0._depthwise_conv.weight (32, 1, 3, 3)
+   image_encoder._blocks.0._bn1.weight (32,)
+   image_encoder._blocks.0._bn1.bias (32,)
+   image_encoder._blocks.0._bn1.running_mean (32,)
+   image_encoder._blocks.0._bn1.running_var (32,)
+
+Carregamento com efficientnet_pytorch (formato nativo do Mammo-CLIP):
+   efficientnet-b2: 506/506 pesos do checkpoint casam (modelo tem 508)
+   efficientnet-b5: 86/506 pesos do checkpoint casam (modelo tem 854)
+
+Casamento com EfficientNets do timm (só informativo):
+   tf_efficientnet_b2_ns         0/437  (  0.0%)   ex. faltando: ['conv_stem.weight', 'bn1.weight']
+   efficientnet_b2               0/437  (  0.0%)   ex. faltando: ['conv_stem.weight', 'bn1.weight']
+   tf_efficientnet_b2            0/437  (  0.0%)   ex. faltando: ['conv_stem.weight', 'bn1.weight']
+   tf_efficientnet_b5_ns         0/736  (  0.0%)   ex. faltando: ['conv_stem.weight', 'bn1.weight']
+   efficientnet_b5               0/736  (  0.0%)   ex. faltando: ['conv_stem.weight', 'bn1.weight']
+   tf_efficientnet_b5            0/736  (  0.0%)   ex. faltando: ['conv_stem.weight', 'bn1.weight']

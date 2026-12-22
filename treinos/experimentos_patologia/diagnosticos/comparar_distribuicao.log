@@ -1,0 +1,21 @@
+   (modo: recorte da lesão | arquivo com descrição batendo o modo: 2864 | sem descrição útil, usado por fallback (maior resolução): 0 | pastas sem nenhum candidato válido (só tinha máscara, ou vazia): 2551)
+   (modo: recorte da lesão | arquivo com descrição batendo o modo: 704 | sem descrição útil, usado por fallback (maior resolução): 246 | pastas sem nenhum candidato válido (só tinha máscara, ou vazia): 410)
+============================================================================================
+                            pool de treino       teste oficial
+imagens                               2864                 950
+% maligno                            41.2%               39.2%
+% calcificação                       54.0%               60.2%
+lado mediano (px)                      337                 410
+============================================================================================
+Faixas de tamanho definidas pelos QUINTIS DO POOL DE TREINO:
+faixa     lado~px   % das imgs (treino)  % das imgs (teste)  %maligno (treino)  %maligno (teste)
+1             165                 20.0%               11.5%              18.5%             24.8%
+2             260                 20.0%               15.7%              37.9%             30.2%
+3             337                 19.9%               18.4%              41.0%             38.9%
+4             437                 20.0%               15.3%              48.4%             43.4%
+5             734                 20.0%               39.2%              60.4%             45.4%
+============================================================================================
+Como ler:
+  - '% das imgs' muito diferente entre treino e teste = mistura de tamanhos diferente.
+  - '%maligno' por faixa diferente = a relação tamanho x malignidade não é a mesma no teste.
+  - Se as duas colunas forem parecidas, o gap vem de outra coisa (aparelho, população, rótulo).

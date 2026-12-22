@@ -1,0 +1,38 @@
+{
+  "tam": 768,
+  "classes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "peso4": 2.0,
+  "validacao": {
+    "n": 297,
+    "acc": 0.7138047138047138,
+    "kappa_ponderado": 0.6992405063291139,
+    "acc_densa_vs_nao": 0.8552188552188552,
+    "sens_densidade4": 0.74
+  },
+  "teste": {
+    "n": 1050,
+    "acc": 0.7266666666666667,
+    "kappa_ponderado": 0.6723595672242166,
+    "acc_densa_vs_nao": 0.8657142857142858,
+    "sens_densidade4": 0.6774193548387096
+  },
+  "teste_cbis": {
+    "n": 674,
+    "acc": 0.7151335311572701,
+    "kappa_ponderado": 0.6925087607167257,
+    "acc_densa_vs_nao": 0.8827893175074184,
+    "sens_densidade4": 0.7863247863247863
+  },
+  "teste_cdd": {
+    "n": 376,
+    "acc": 0.7473404255319149,
+    "kappa_ponderado": 0.567577928456765,
+    "acc_densa_vs_nao": 0.8351063829787234,
+    "sens_densidade4": 0.34210526315789475
+  }
+}

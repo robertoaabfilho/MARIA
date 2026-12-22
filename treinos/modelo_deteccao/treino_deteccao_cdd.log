@@ -1,0 +1,25 @@
+treino: 2642 imagens, 3482 lesões
+validacao: 298 imagens, 345 lesões
+teste: 1076 imagens, 1527 lesões
+época  1/16  perda 0.2385  val 0.25FP:39.1%  0.5FP:51.0%  1FP:59.1%  2FP:64.6%  4FP:73.6%  (479s)  *salvo*
+época  2/16  perda 0.2102  val 0.25FP:41.7%  0.5FP:51.3%  1FP:61.7%  2FP:70.4%  4FP:79.7%  (471s)  *salvo*
+época  3/16  perda 0.2056  val 0.25FP:40.9%  0.5FP:50.7%  1FP:63.8%  2FP:72.8%  4FP:78.8%  (470s)  *salvo*
+época  4/16  perda 0.1990  val 0.25FP:45.5%  0.5FP:52.2%  1FP:64.9%  2FP:71.9%  4FP:76.8%  (471s)  *salvo*
+época  5/16  perda 0.1954  val 0.25FP:46.4%  0.5FP:55.4%  1FP:63.2%  2FP:73.3%  4FP:81.4%  (470s)  *salvo*
+época  6/16  perda 0.1886  val 0.25FP:49.3%  0.5FP:60.0%  1FP:68.1%  2FP:78.3%  4FP:84.1%  (470s)  *salvo*
+época  7/16  perda 0.1819  val 0.25FP:46.1%  0.5FP:56.2%  1FP:67.0%  2FP:76.2%  4FP:84.1%  (472s)
+época  8/16  perda 0.1777  val 0.25FP:47.2%  0.5FP:58.6%  1FP:67.0%  2FP:74.2%  4FP:82.9%  (469s)
+época  9/16  perda 0.1719  val 0.25FP:49.9%  0.5FP:60.0%  1FP:70.4%  2FP:79.4%  4FP:84.3%  (473s)  *salvo*
+época 10/16  perda 0.1642  val 0.25FP:48.7%  0.5FP:59.7%  1FP:69.6%  2FP:75.1%  4FP:83.2%  (473s)
+época 11/16  perda 0.1592  val 0.25FP:52.8%  0.5FP:63.8%  1FP:70.4%  2FP:78.6%  4FP:84.6%  (470s)  *salvo*
+época 12/16  perda 0.1500  val 0.25FP:55.7%  0.5FP:63.8%  1FP:71.9%  2FP:78.0%  4FP:85.8%  (471s)  *salvo*
+época 13/16  perda 0.1443  val 0.25FP:57.4%  0.5FP:65.2%  1FP:69.9%  2FP:75.9%  4FP:84.3%  (470s)
+época 14/16  perda 0.1375  val 0.25FP:53.9%  0.5FP:63.8%  1FP:72.5%  2FP:78.6%  4FP:85.8%  (470s)  *salvo*
+época 15/16  perda 0.1330  val 0.25FP:54.2%  0.5FP:65.5%  1FP:70.4%  2FP:76.8%  4FP:85.2%  (469s)
+época 16/16  perda 0.1329  val 0.25FP:55.1%  0.5FP:65.5%  1FP:71.0%  2FP:78.6%  4FP:85.8%  (472s)  *salvo*
+
+=== Melhor época ===
+validação : 0.25FP:55.1%  0.5FP:65.5%  1FP:71.0%  2FP:78.6%  4FP:85.8%
+TESTE (1076 imagens, 1527 lesões): 0.25FP:45.8%  0.5FP:54.1%  1FP:62.0%  2FP:70.1%  4FP:76.8%
+Ponto de operação (limiar 0.273, 1 FP/img na validação): teste calcificacao 58.1%, cdd 63.5%, massa 72.3%  | FP/img no teste 1.21
+Pesos: /home/nap_07/MARIA/MARIA/modelo/modelo_deteccao/detector_lesao_cdd.pth

@@ -1,0 +1,24 @@
+
+CBIS-DDSM fora-da-dobra (sem pacientes do teste oficial): 2781 lesões, 1217 pacientes
+------------------------------------------------------------------------------------------------
+modelo            AUC     acc    sens   espec   AUC por dobra            massa  calcif.
+em uso          0.840   76.3%   73.2%   78.5%   0.835 0.861 0.847 0.794 0.863   0.852  0.824
+controle        0.836   75.4%   72.3%   77.6%   0.835 0.857 0.847 0.783 0.861   0.849  0.818
+atributos       0.841   76.0%   72.9%   78.1%   0.840 0.865 0.853 0.790 0.862   0.856  0.820
+
+Diferenças (IC 95%, bootstrap por paciente; IC que inclui 0 = sem diferença demonstrada):
+   atributos − controle: ΔAUC +0.0051 [+0.0019; +0.0085] | melhor em 5/5 dobras
+   atributos − em uso: ΔAUC +0.0011 [-0.0034; +0.0058] | melhor em 3/5 dobras
+   controle − em uso: ΔAUC -0.0040 [-0.0085; +0.0004] | melhor em 1/5 dobras
+
+CDD-CESM (externo, ensemble de 5 redes com TTA):
+   em uso         AUC 0.807  acc 74.5%  sens 83.7%  espec 65.1%
+   controle       AUC 0.812  acc 74.2%  sens 85.0%  espec 63.3%
+   atributos      AUC 0.815  acc 75.2%  sens 84.7%  espec 65.7%
+   atributos − controle: ΔAUC +0.0030 [-0.0039; +0.0100]
+   atributos − em uso: ΔAUC +0.0088 [-0.0006; +0.0191]
+   controle − em uso: ΔAUC +0.0058 [-0.0004; +0.0127]
+
+DECISÃO: fora-da-dobra OK | CDD-CESM OK -> ADOTAR (substituir os pesos em uso, com manifesto novo)
+
+💾 /home/nap_07/MARIA/arquivo_treino/modelo_patologia/resultados/relatorio_comparacao.json

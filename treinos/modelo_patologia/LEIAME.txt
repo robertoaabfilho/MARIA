@@ -1,0 +1,13 @@
+Treino da patologia com atributos da lesão como alvos auxiliares (item 2 das sugestões de melhoria)
+====================================================================================================
+atributos_cbis.py              rótulos auxiliares (forma, margem, tipo e distribuição da calcificação, sutileza)
+treinar_patologia_atributos.py treino em 5 dobras (mesmo protocolo do modelo em uso; --peso_atributos 0 = controle)
+avaliar_atributos.py           compara atributos × controle × em uso (fora-da-dobra e CDD-CESM) e aplica o critério
+rodar_comparacao.sh            roda tudo em sequência (≈ 1h30 na GPU); logs e modelos em resultados/
+legado/                        dependências copiadas de ~/MARIA/treinos/experimentos_patologia (maria_v2_nucleo e mammoclip_util só
+                               existem compilados para Python 3.14: o código-fonte foi apagado numa limpeza antiga)
+Requer: o checkpoint do Mammo-CLIP e os caches de recortes em ~/MARIA/treinos/experimentos_patologia (veja PADROES no script)
+e o pacote omegaconf (para ler o checkpoint).
+Para adotar um modelo novo: copie resultados/atributos/modelo_dobra_k_maria.pth para
+MARIA/modelo/modelo_patologia/mammoclip512_dobra_k.pth, regenere a calibração (gerar_calibracao.py com o oof novo),
+o manifesto (python modelo/manifesto.py --gerar) e rode os testes.

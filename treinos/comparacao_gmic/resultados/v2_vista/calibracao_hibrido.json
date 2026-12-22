@@ -1,0 +1,67 @@
+{
+ "gmic_media": -1.4965437512010857,
+ "gmic_desvio": 1.8246709893253736,
+ "maria_media": 0.19692063263027823,
+ "maria_desvio": 0.986791072284308,
+ "eps": 0.001,
+ "maria_sem_lesao": 0.19636055170000002,
+ "a": 1.9592870478813025,
+ "b": 0.48020570445697297,
+ "alta": 0.366,
+ "media": 0.1675,
+ "origem": "CMMD (metade A: 940 mamas, separada por paciente); conferido na metade B (932 mamas)",
+ "nota": "escore da mama = logística (pesos equilibrados) da média dos logits padronizados de GMIC (média das imagens) e MARIA (máxima das lesões, recorte + contexto, P bruta); NÃO é a probabilidade de câncer. Limites com a sensibilidade da prioridade em uso: alta 80%, média 96%.",
+ "conferencia_metade_B": {
+  "metade_A": {
+   "mamas": 940,
+   "malignas": 645
+  },
+  "metade_B": {
+   "mamas": 932,
+   "malignas": 671
+  },
+  "auc_B": {
+   "MARIA (em uso)": 0.758,
+   "GMIC": 0.787,
+   "híbrido": 0.813
+  },
+  "alta_B": {
+   "MARIA (em uso)": {
+    "sens": 0.778,
+    "esp": 0.552
+   },
+   "híbrido": {
+    "sens": 0.811,
+    "esp": 0.625
+   }
+  },
+  "media_B": {
+   "MARIA (em uso)": {
+    "sens": 0.954,
+    "esp": 0.172
+   },
+   "híbrido": {
+    "sens": 0.957,
+    "esp": 0.18
+   }
+  },
+  "por_achado_B": {
+   "both": {
+    "MARIA": 0.814,
+    "GMIC": 0.871,
+    "híbrido": 0.874
+   },
+   "calcification": {
+    "MARIA": 0.697,
+    "GMIC": 0.877,
+    "híbrido": 0.855
+   },
+   "mass": {
+    "MARIA": 0.756,
+    "GMIC": 0.713,
+    "híbrido": 0.757
+   }
+  }
+ },
+ "entrada_gmic": "resultados/v2_vista/gmic_por_mama.csv"
+}

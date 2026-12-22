@@ -1,0 +1,10 @@
+Imagens em comum: 2864
+==============================================================================================================
+   base (aug do v2)           acc  75.7%  AUC 0.834  sens(pequenos)  50.8%  | acc por dobra: 74.0 76.4 77.3 70.0 80.6
+   contexto                   acc  77.5%  AUC 0.851  sens(pequenos)  48.3%  | acc por dobra: 78.0 75.7 78.0 77.8 78.0
+
+Diferença contra a base (bootstrap pareado por paciente; IC incluindo 0 = não dá para afirmar melhora):
+   contexto                   Δacc +1.85 pts [-0.34; +4.13]   ΔAUC +0.0175 [-0.0021; +0.0371]   dobras melhores: 3/5
+==============================================================================================================
+Obs.: o IC mede só o acaso da AMOSTRA. Repetir o mesmo treino com outra semente também varia ~0,5 pt;
+      trate ganhos < 1 ponto como ruído, a menos que o IC exclua o zero e a AUC também suba.

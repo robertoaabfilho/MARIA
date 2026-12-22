@@ -1,0 +1,40 @@
+{
+  "config": {
+    "nome": "cv_mama",
+    "preproc": "mama",
+    "amostragem": "nao",
+    "tam": 512,
+    "epocas": 12,
+    "lr": 0.0003,
+    "dobras": 5,
+    "semente": 42,
+    "avaliar_teste": false,
+    "so_teste": false,
+    "dados": "/home/nap_07/MARIA/dados_deteccao",
+    "cbis": "/home/nap_07/CBIS_DDSM",
+    "cdd_xlsx": "/home/nap_07/MARIA/_para_apagar/cdd_cesm/Radiology-manual-annotations.xlsx"
+  },
+  "oof": {
+    "todas": {
+      "n": 2883,
+      "acc": 0.7082899757197364,
+      "kappa_ponderado": 0.6763595625586848,
+      "acc_densa_vs_nao": 0.8515435310440513,
+      "sens_densidade4": 0.6904761904761905
+    },
+    "cbis": {
+      "n": 2356,
+      "acc": 0.6956706281833617,
+      "kappa_ponderado": 0.6827726903412821,
+      "acc_densa_vs_nao": 0.8590831918505942,
+      "sens_densidade4": 0.7256410256410256
+    },
+    "cdd_cesm": {
+      "n": 527,
+      "acc": 0.7647058823529411,
+      "kappa_ponderado": 0.56465565666779,
+      "acc_densa_vs_nao": 0.8178368121442126,
+      "sens_densidade4": 0.23333333333333334
+    }
+  }
+}

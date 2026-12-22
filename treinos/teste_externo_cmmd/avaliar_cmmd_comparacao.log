@@ -1,0 +1,29 @@
+📂 cache: 1775 pacientes, 12578 caixas
+   patologia 'em uso' (recorte): 35.7 min
+   patologia 'item2_cdd' (recorte): 35.6 min
+   patologia 'contexto' (contexto): 35.6 min
+
+CMMD: 1872 mamas (1316 malignas) de 1775 pacientes
+Detector: alguma caixa em 100% das mamas malignas e 100% das benignas (5.3 caixas por mama)
+
+[em uso] AUC por mama 0.726 [0.702; 0.750] | caixa principal 0.678 | prioridade alta: sens 79%, espec 47%
+   por achado: both 0.780 (n=461), calcification 0.644 (n=262), mass 0.731 (n=1149)
+   por idade:  40–49 0.675 (n=737), 50–59 0.695 (n=459), 60–69 0.833 (n=204), < 40 0.648 (n=417), ≥ 70 0.897 (n=55)
+   sensibilidade da prioridade alta por subtipo: HER2-enriched 89% (n=135), Luminal A 80% (n=152), Luminal B 78% (n=376), triple negative 83% (n=86)
+
+[item2_cdd] AUC por mama 0.741 [0.717; 0.763] | caixa principal 0.698 | prioridade alta: sens 74%, espec 57% | Δ vs em uso +0.0145 [+0.0015; +0.0263]
+   por achado: both 0.799 (n=461), calcification 0.653 (n=262), mass 0.739 (n=1149)
+   por idade:  40–49 0.686 (n=737), 50–59 0.714 (n=459), 60–69 0.851 (n=204), < 40 0.655 (n=417), ≥ 70 0.962 (n=55)
+   sensibilidade da prioridade alta por subtipo: HER2-enriched 84% (n=135), Luminal A 77% (n=152), Luminal B 72% (n=376), triple negative 74% (n=86)
+
+[contexto] AUC por mama 0.739 [0.715; 0.761] | caixa principal 0.710 | prioridade alta: sens 36%, espec 95% | Δ vs em uso +0.0123 [-0.0111; +0.0332]
+   por achado: both 0.754 (n=461), calcification 0.722 (n=262), mass 0.731 (n=1149)
+   por idade:  40–49 0.702 (n=737), 50–59 0.731 (n=459), 60–69 0.828 (n=204), < 40 0.653 (n=417), ≥ 70 0.859 (n=55)
+   sensibilidade da prioridade alta por subtipo: HER2-enriched 40% (n=135), Luminal A 47% (n=152), Luminal B 32% (n=376), triple negative 34% (n=86)
+
+[em uso + contexto (média)] AUC por mama 0.746 [0.723; 0.768] | caixa principal 0.712 | prioridade alta: sens 49%, espec 88% | Δ vs em uso +0.0194 [+0.0079; +0.0306]
+   por achado: both 0.784 (n=461), calcification 0.688 (n=262), mass 0.744 (n=1149)
+   por idade:  40–49 0.695 (n=737), 50–59 0.731 (n=459), 60–69 0.850 (n=204), < 40 0.662 (n=417), ≥ 70 0.878 (n=55)
+   sensibilidade da prioridade alta por subtipo: HER2-enriched 61% (n=135), Luminal A 55% (n=152), Luminal B 48% (n=376), triple negative 43% (n=86)
+
+💾 /home/nap_07/MARIA/arquivo_treino/teste_externo_cmmd/resultados

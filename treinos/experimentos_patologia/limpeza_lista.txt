@@ -1,0 +1,9 @@
+📁 /home/nap_07/MARIA.3
+
+1) Pesos do modelo final (modelo_v3):
+❌ Falta mammoclip512_dobra_1.pth e também /home/nap_07/MARIA.3/kfold_mc_recorte_512_final/modelo_dobra_1.pth. NÃO limpe antes de recuperar esses pesos.
+❌ Falta mammoclip512_dobra_2.pth e também /home/nap_07/MARIA.3/kfold_mc_recorte_512_final/modelo_dobra_2.pth. NÃO limpe antes de recuperar esses pesos.
+❌ Falta mammoclip512_dobra_3.pth e também /home/nap_07/MARIA.3/kfold_mc_recorte_512_final/modelo_dobra_3.pth. NÃO limpe antes de recuperar esses pesos.
+❌ Falta mammoclip512_dobra_4.pth e também /home/nap_07/MARIA.3/kfold_mc_recorte_512_final/modelo_dobra_4.pth. NÃO limpe antes de recuperar esses pesos.
+❌ Falta mammoclip512_dobra_5.pth e também /home/nap_07/MARIA.3/kfold_mc_recorte_512_final/modelo_dobra_5.pth. NÃO limpe antes de recuperar esses pesos.
+Interrompido: sem os pesos finais não é seguro limpar.

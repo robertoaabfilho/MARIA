@@ -1,0 +1,27 @@
+treino: 2586 imagens | por densidade [308, 996, 912, 370]
+validacao: 297 imagens | por densidade [36, 117, 94, 50]
+teste: 1050 imagens | por densidade [79, 392, 424, 155]
+época  1/15  perda 1.1563  val acc 31.3%  kappa 0.247  densa×não 70.0%  sens.dens4 100%  (128s)  *salvo*
+época  2/15  perda 1.1220  val acc 59.9%  kappa 0.543  densa×não 75.4%  sens.dens4 78%  (122s)  *salvo*
+época  3/15  perda 1.0318  val acc 48.8%  kappa 0.283  densa×não 66.3%  sens.dens4 24%  (123s)
+época  4/15  perda 1.0367  val acc 58.9%  kappa 0.552  densa×não 73.4%  sens.dens4 74%  (122s)  *salvo*
+época  5/15  perda 0.9951  val acc 57.2%  kappa 0.518  densa×não 76.4%  sens.dens4 90%  (123s)
+época  6/15  perda 0.9784  val acc 49.8%  kappa 0.451  densa×não 77.4%  sens.dens4 98%  (123s)
+época  7/15  perda 0.9534  val acc 63.6%  kappa 0.594  densa×não 77.4%  sens.dens4 54%  (123s)  *salvo*
+época  8/15  perda 0.9426  val acc 67.0%  kappa 0.629  densa×não 81.1%  sens.dens4 66%  (124s)  *salvo*
+época  9/15  perda 0.8976  val acc 63.0%  kappa 0.588  densa×não 76.8%  sens.dens4 82%  (123s)
+época 10/15  perda 0.8979  val acc 71.7%  kappa 0.670  densa×não 83.8%  sens.dens4 76%  (123s)  *salvo*
+época 11/15  perda 0.8800  val acc 60.9%  kappa 0.555  densa×não 80.1%  sens.dens4 92%  (122s)
+época 12/15  perda 0.8311  val acc 71.7%  kappa 0.687  densa×não 83.8%  sens.dens4 84%  (122s)  *salvo*
+época 13/15  perda 0.8083  val acc 71.4%  kappa 0.678  densa×não 84.5%  sens.dens4 74%  (122s)
+época 14/15  perda 0.7915  val acc 71.4%  kappa 0.699  densa×não 85.5%  sens.dens4 74%  (123s)  *salvo*
+época 15/15  perda 0.7894  val acc 71.4%  kappa 0.678  densa×não 84.5%  sens.dens4 78%  (124s)
+teste: acc 0.727, kappa_ponderado 0.672, acc_densa_vs_nao 0.866, sens_densidade4 0.677 (n=1050)
+teste_cbis: acc 0.715, kappa_ponderado 0.693, acc_densa_vs_nao 0.883, sens_densidade4 0.786 (n=674)
+teste_cdd: acc 0.747, kappa_ponderado 0.568, acc_densa_vs_nao 0.835, sens_densidade4 0.342 (n=376)
+matriz de confusão do teste (linhas = verdade 1-4, colunas = previsto 1-4):
+[[ 44  33   0   2]
+ [ 33 295  57   7]
+ [  0  70 319  35]
+ [  0   5  45 105]]
+Pesos: /home/nap_07/MARIA/MARIA/modelo/modelo_densidade/dens_768_peso2.pth

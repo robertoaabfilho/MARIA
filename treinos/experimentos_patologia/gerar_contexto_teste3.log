@@ -1,0 +1,15 @@
+📂 Varrendo /home/nap_07/CBIS_DDSM/cbis_ddsm_organizado (teste: Calc-Test, Mass-Test) ...
+   704 recortes reais | 645 mamografias completas | 704 lesões com arquivos
+
+Mamografias:   1%|▏         | 9/645 [00:06<11:04,  1.04s/it]
+
+✅ 702 de 704 lesões com contexto (99.7%).
+   máscaras redimensionadas: 13
+   janela em px originais: mediana 1707 | mín 1707 | máx 2811 (lesões maiores que a janela padrão 1706 px: 15)
+   malignos: 274 de 702 (39.0%)
+
+⚠️  Lesões que ficaram de fora:
+   sem_mascara                  2
+
+💾 /home/nap_07/MARIA.3/contexto_teste_512_0.30.npz
+🖼️  Exemplos em /home/nap_07/MARIA.3/contexto_previews/ — ABRA e confira que a caixa vermelha está sobre a lesão.

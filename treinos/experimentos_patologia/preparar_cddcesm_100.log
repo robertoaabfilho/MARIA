@@ -1,0 +1,12 @@
+📂 657 vistas com segmentação (DM e/ou CM) | 666 com rótulo na tabela | 2002 arquivos de imagem
+   pixel 100 µm -> escala do contexto 0.600 | escala do recorte 2.000
+   achados: massa 201 | calcificação 163 | massa+calcificação/indef. 71
+
+✅ 435 lesões (uma por imagem DM) | pacientes 199 | malignas 241 (55.4%) | baseline benigno 44.6%
+   tamanho das imagens (altura x largura): mediana 2344 x 1289 | mín 1429 x 402 | máx 4036 x 2522
+   lesões que cabem na janela padrão do treino: 246 de 435 (malignas 94) | maiores que a janela: 189
+   imagens com mais de uma região: 289 (usada: maior)
+   descartadas: {'achado_nao_massa_nem_calc': 219, 'sem_rotulo': 3}
+💾 /home/nap_07/MARIA.3/cddcesm_recorte_100um.npz
+💾 /home/nap_07/MARIA.3/cddcesm_contexto_100um.npz
+🖼️  /home/nap_07/MARIA.3/cddcesm_conferencia_100um.png  (cada par: contexto com a caixa em vermelho | recorte). CONFIRA: a caixa deve cercar uma lesão.

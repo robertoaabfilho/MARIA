@@ -1,0 +1,11 @@
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+dobra 1/5 pronta (12 min)
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+dobra 2/5 pronta (25 min)
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+dobra 3/5 pronta (37 min)
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+dobra 4/5 pronta (49 min)
+   efficientnet-b2 (efficientnet_pytorch): 506 pesos lidos | faltando: 0 | inesperados: 0
+dobra 5/5 pronta (65 min)
+OOF (2883 imagens): todas: kappa 0.712 d×n 87.2% dens4 72% | cbis: kappa 0.720 d×n 88.1% dens4 75% | cdd_cesm: kappa 0.615 d×n 83.1% dens4 37%

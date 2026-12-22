@@ -1,0 +1,46 @@
+{
+ "forma": [
+  "ARCHITECTURAL_DISTORTION",
+  "ASYMMETRIC_BREAST_TISSUE",
+  "FOCAL_ASYMMETRIC_DENSITY",
+  "IRREGULAR",
+  "LOBULATED",
+  "LYMPH_NODE",
+  "OVAL",
+  "ROUND"
+ ],
+ "margem": [
+  "CIRCUMSCRIBED",
+  "ILL_DEFINED",
+  "MICROLOBULATED",
+  "OBSCURED",
+  "SPICULATED"
+ ],
+ "tipo_calc": [
+  "AMORPHOUS",
+  "COARSE",
+  "DYSTROPHIC",
+  "FINE_LINEAR_BRANCHING",
+  "LARGE_RODLIKE",
+  "LUCENT_CENTER",
+  "PLEOMORPHIC",
+  "PUNCTATE",
+  "ROUND_AND_REGULAR",
+  "VASCULAR",
+  "OUTRO"
+ ],
+ "distrib": [
+  "CLUSTERED",
+  "DIFFUSELY_SCATTERED",
+  "LINEAR",
+  "REGIONAL",
+  "SEGMENTAL"
+ ],
+ "sutileza": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ]
+}

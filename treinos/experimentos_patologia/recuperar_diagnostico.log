@@ -1,0 +1,12 @@
+📂 282 lesões 'sem_completa' no arquivo de falhas
+   = 246 mamografias completas distintas (paciente+lado+vista) que faltam
+🔎 Varrendo /home/nap_07/CBIS_DDSM/cbis_ddsm_organizado para ver o que existe (só cabeçalhos; alguns minutos) ...
+   10239 arquivos .dcm lidos | 2857 mamografias completas presentes no total
+
+   Faltam de verdade (não existem na pasta): 246
+   Existem, mas o gerar_contexto não achou: 0
+   Ausentes por subset: {'Calc-Test': 246}
+
+📋 Séries a baixar: 246 (sem correspondência nos CSVs: 0)
+💾 faltantes_completas_teste.tcia  |  faltantes_completas_teste.csv
+   Abra o .tcia no NBIA Data Retriever, baixe numa pasta NOVA e depois rode o subcomando 'organizar'.

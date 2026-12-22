@@ -1,0 +1,26 @@
+Imagens em comum: 2864
+
+============================================================================================
+modelo             acc     AUC   IC95% da AUC        sens    espec
+--------------------------------------------------------------------------------------------
+contexto         77.5%   0.851   [0.832; 0.870]     63.0%   87.7%
+semlesao         68.7%   0.754   [0.728; 0.778]     63.3%   72.5%
+so_tamanho       61.4%   0.666   [0.632; 0.700]     58.7%   63.3%
+baseline (tudo benigno): 58.8%
+============================================================================================
+
+1) O entorno sozinho supera o acaso?
+   AUC sem lesão 0.754 [0.728; 0.778] -> IC exclui 0,5: há sinal no entorno
+
+2) O entorno sozinho supera o tamanho da lesão?
+   ΔAUC (sem lesão − só tamanho) = +0.088  IC [+0.058; +0.119] -> sobra sinal além do tamanho (possível atalho ou contexto legítimo)
+
+3) Quanto do modelo com contexto depende da lesão?
+   AUC com lesão 0.851 | sem lesão 0.754 | só tamanho 0.666
+   do ganho acima do acaso, 72% permanece sem a lesão (28% depende da lesão).
+
+Leitura:
+ - Atalho preocupante: semlesao claramente acima de so_tamanho E perto do AUC com lesão.
+ - Contexto saudável: grande queda sem a lesão e semlesao ≈ so_tamanho.
+ - Zona intermediária: sinal além do tamanho, mas bem abaixo do modelo com lesão. Pode ser densidade
+   da mama (legítimo) ou viés da base: só a validação externa (outra base) separa os dois.

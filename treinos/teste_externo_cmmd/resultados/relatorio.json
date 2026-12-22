@@ -1,0 +1,322 @@
+{
+ "base": "CMMD (TCIA, CC BY 4.0), mamografia digital, China; rótulo por mama confirmado por biópsia",
+ "unidade": "mama (maior P entre as caixas do detector nas imagens da mama; sem caixa = 0)",
+ "mamas": 1872,
+ "malignas": 1316,
+ "pacientes": 1775,
+ "limiar_deteccao": 0.5,
+ "deteccao": {
+  "mamas_malignas_com_caixa": 1.0,
+  "mamas_benignas_com_caixa": 1.0,
+  "caixas_por_mama": 5.259615384615385
+ },
+ "modelos": {
+  "anterior (atributos, só recorte)": {
+   "auc": 0.7263200837506287,
+   "ic95": [
+    0.7022962412340996,
+    0.7499973026423422
+   ],
+   "auc_caixa_principal": 0.6780350036080558,
+   "ic95_caixa_principal": [
+    0.6536504327022943,
+    0.703576419669873
+   ],
+   "prioridade_alta_sens": 0.7948328267477204,
+   "prioridade_alta_espec": 0.47482014388489213,
+   "por_achado": {
+    "both": {
+     "n": 461,
+     "auc": 0.7802165354330708
+    },
+    "calcification": {
+     "n": 262,
+     "auc": 0.6435448232323233
+    },
+    "mass": {
+     "n": 1149,
+     "auc": 0.7306533308743133
+    }
+   },
+   "por_idade": {
+    "40–49": {
+     "n": 737,
+     "auc": 0.6753848887740102
+    },
+    "50–59": {
+     "n": 459,
+     "auc": 0.6951791663833549
+    },
+    "60–69": {
+     "n": 204,
+     "auc": 0.8332932981023301
+    },
+    "< 40": {
+     "n": 417,
+     "auc": 0.6479127178586288
+    },
+    "≥ 70": {
+     "n": 55,
+     "auc": 0.8974358974358974
+    }
+   },
+   "sens_por_subtipo": {
+    "HER2-enriched": {
+     "n": 135,
+     "sens_prioridade_alta": 0.8888888888888888
+    },
+    "Luminal A": {
+     "n": 152,
+     "sens_prioridade_alta": 0.7960526315789473
+    },
+    "Luminal B": {
+     "n": 376,
+     "sens_prioridade_alta": 0.7792553191489362
+    },
+    "triple negative": {
+     "n": 86,
+     "sens_prioridade_alta": 0.8255813953488372
+    }
+   }
+  },
+  "item 2 (CBIS + CDD-CESM, só recorte)": {
+   "auc": 0.7407734906299883,
+   "ic95": [
+    0.7172175561757457,
+    0.7634354569256402
+   ],
+   "auc_caixa_principal": 0.6976688406114016,
+   "ic95_caixa_principal": [
+    0.6733428451252355,
+    0.7212189994695462
+   ],
+   "prioridade_alta_sens": 0.743161094224924,
+   "prioridade_alta_espec": 0.5683453237410072,
+   "por_achado": {
+    "both": {
+     "n": 461,
+     "auc": 0.7987860892388452
+    },
+    "calcification": {
+     "n": 262,
+     "auc": 0.6532512626262627
+    },
+    "mass": {
+     "n": 1149,
+     "auc": 0.7386215436498005
+    }
+   },
+   "por_idade": {
+    "40–49": {
+     "n": 737,
+     "auc": 0.6860713074102196
+    },
+    "50–59": {
+     "n": 459,
+     "auc": 0.7139457401237507
+    },
+    "60–69": {
+     "n": 204,
+     "auc": 0.8510689406677876
+    },
+    "< 40": {
+     "n": 417,
+     "auc": 0.6551939346308537
+    },
+    "≥ 70": {
+     "n": 55,
+     "auc": 0.9615384615384616
+    }
+   },
+   "sens_por_subtipo": {
+    "HER2-enriched": {
+     "n": 135,
+     "sens_prioridade_alta": 0.837037037037037
+    },
+    "Luminal A": {
+     "n": 152,
+     "sens_prioridade_alta": 0.7697368421052632
+    },
+    "Luminal B": {
+     "n": 376,
+     "sens_prioridade_alta": 0.723404255319149
+    },
+    "triple negative": {
+     "n": 86,
+     "sens_prioridade_alta": 0.7441860465116279
+    }
+   },
+   "delta_vs_em_uso": {
+    "delta_auc": 0.014453406879359587,
+    "ic95": [
+     0.0014855217853515317,
+     0.02632085192734044
+    ]
+   }
+  },
+  "contexto sozinho": {
+   "auc": 0.7386523911569833,
+   "ic95": [
+    0.7154571592689047,
+    0.7612739692030155
+   ],
+   "auc_caixa_principal": 0.7097735944982616,
+   "ic95_caixa_principal": [
+    0.6852149786851549,
+    0.7346698070436832
+   ],
+   "prioridade_alta_sens": 0.35714285714285715,
+   "prioridade_alta_espec": 0.9532374100719424,
+   "por_achado": {
+    "both": {
+     "n": 461,
+     "auc": 0.7536089238845144
+    },
+    "calcification": {
+     "n": 262,
+     "auc": 0.7217487373737373
+    },
+    "mass": {
+     "n": 1149,
+     "auc": 0.731027123868741
+    }
+   },
+   "por_idade": {
+    "40–49": {
+     "n": 737,
+     "auc": 0.7017657226862248
+    },
+    "50–59": {
+     "n": 459,
+     "auc": 0.7312844223838989
+    },
+    "60–69": {
+     "n": 204,
+     "auc": 0.8280086476098967
+    },
+    "< 40": {
+     "n": 417,
+     "auc": 0.6528362072950857
+    },
+    "≥ 70": {
+     "n": 55,
+     "auc": 0.858974358974359
+    }
+   },
+   "sens_por_subtipo": {
+    "HER2-enriched": {
+     "n": 135,
+     "sens_prioridade_alta": 0.4
+    },
+    "Luminal A": {
+     "n": 152,
+     "sens_prioridade_alta": 0.46710526315789475
+    },
+    "Luminal B": {
+     "n": 376,
+     "sens_prioridade_alta": 0.3191489361702128
+    },
+    "triple negative": {
+     "n": 86,
+     "sens_prioridade_alta": 0.3372093023255814
+    }
+   },
+   "delta_vs_em_uso": {
+    "delta_auc": 0.012332307406354603,
+    "ic95": [
+     -0.01107838601593478,
+     0.03324425175744497
+    ]
+   }
+  },
+  "anterior + contexto (média)": {
+   "auc": 0.7457250005466751,
+   "ic95": [
+    0.7226836092461245,
+    0.7684673662375503
+   ],
+   "auc_caixa_principal": 0.7121475312151495,
+   "ic95_caixa_principal": [
+    0.6884279552506529,
+    0.7364955458799826
+   ],
+   "prioridade_alta_sens": 0.4878419452887538,
+   "prioridade_alta_espec": 0.8758992805755396,
+   "por_achado": {
+    "both": {
+     "n": 461,
+     "auc": 0.7840223097112862
+    },
+    "calcification": {
+     "n": 262,
+     "auc": 0.6875
+    },
+    "mass": {
+     "n": 1149,
+     "auc": 0.7439830854553358
+    }
+   },
+   "por_idade": {
+    "40–49": {
+     "n": 737,
+     "auc": 0.6953118689520363
+    },
+    "50–59": {
+     "n": 459,
+     "auc": 0.7312844223838989
+    },
+    "60–69": {
+     "n": 204,
+     "auc": 0.8503483065097285
+    },
+    "< 40": {
+     "n": 417,
+     "auc": 0.6619203920299569
+    },
+    "≥ 70": {
+     "n": 55,
+     "auc": 0.8782051282051282
+    }
+   },
+   "sens_por_subtipo": {
+    "HER2-enriched": {
+     "n": 135,
+     "sens_prioridade_alta": 0.6148148148148148
+    },
+    "Luminal A": {
+     "n": 152,
+     "sens_prioridade_alta": 0.5460526315789473
+    },
+    "Luminal B": {
+     "n": 376,
+     "sens_prioridade_alta": 0.48138297872340424
+    },
+    "triple negative": {
+     "n": 86,
+     "sens_prioridade_alta": 0.43023255813953487
+    }
+   },
+   "delta_vs_em_uso": {
+    "delta_auc": 0.01940491679604639,
+    "ic95": [
+     0.007882946603607976,
+     0.030609282909948105
+    ]
+   }
+  },
+  "item2 + contexto (média) — EM USO desde 20/11": {
+   "auc": 0.7549323762874198,
+   "ic95": [
+    0.7321215242399409,
+    0.777750959050265
+   ],
+   "delta_vs_em_uso": {
+    "delta_auc": 0.028612292536791095,
+    "ic95": [
+     0.013846071352227887,
+     0.042400713751802925
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+
+====================================================================================================
+detector_lesao  (ponto de operação: score >= 0.387)
+====================================================================================================
+CBIS teste (com lesão)     676 imagens, 787 lesões: no ponto de operação sensibilidade 63.3% com 0.84 FP/imagem
+                           FROC: 0.25FP 45.5%  0.5FP 56.9%  1FP 64.5%  2FP 72.6%  4FP 79.9%
+CDD teste (com lesão)      269 imagens, 740 lesões: no ponto de operação sensibilidade 49.3% com 0.80 FP/imagem
+                           FROC: 0.25FP 26.9%  0.5FP 38.5%  1FP 53.2%  2FP 64.3%  4FP 72.2%
+CDD teste NORMAIS          131 imagens: 0.97 falsos positivos/imagem | 46% dos exames normais com pelo menos 1 caixa
+
+Por densidade (todas as imagens com lesão do CBIS + CDD; normais só do CDD):
+   1                sensibilidade  67.6% (108 lesões) | FP/imagem com lesão 0.89
+   2                sensibilidade  59.1% (523 lesões) | FP/imagem com lesão 0.85 | normais: 1.13 FP/imagem, 49% com caixa (n=39)
+   3                sensibilidade  52.8% (619 lesões) | FP/imagem com lesão 0.78 | normais: 0.99 FP/imagem, 46% com caixa (n=79)
+   4                sensibilidade  59.5% (195 lesões) | FP/imagem com lesão 0.94 | normais: 0.33 FP/imagem, 33% com caixa (n=12)
+   densa (3-4)      sensibilidade  54.4% (814 lesões) | FP/imagem com lesão 0.83 | normais: 0.90 FP/imagem, 44% com caixa (n=91)
+   não densa (1-2)  sensibilidade  60.5% (631 lesões) | FP/imagem com lesão 0.86 | normais: 1.13 FP/imagem, 49% com caixa (n=39)
+
+====================================================================================================
+detector_lesao_cdd  (ponto de operação: score >= 0.273)
+====================================================================================================
+CBIS teste (com lesão)     676 imagens, 787 lesões: no ponto de operação sensibilidade 65.4% com 1.05 FP/imagem
+                           FROC: 0.25FP 47.1%  0.5FP 57.7%  1FP 64.8%  2FP 72.2%  4FP 78.9%
+CDD teste (com lesão)      269 imagens, 740 lesões: no ponto de operação sensibilidade 63.8% com 1.30 FP/imagem
+                           FROC: 0.25FP 44.6%  0.5FP 51.5%  1FP 59.5%  2FP 68.1%  4FP 75.8%
+CDD teste NORMAIS          131 imagens: 1.80 falsos positivos/imagem | 76% dos exames normais com pelo menos 1 caixa
+
+Por densidade (todas as imagens com lesão do CBIS + CDD; normais só do CDD):
+   1                sensibilidade  64.8% (108 lesões) | FP/imagem com lesão 0.94
+   2                sensibilidade  67.3% (523 lesões) | FP/imagem com lesão 1.09 | normais: 0.90 FP/imagem, 51% com caixa (n=39)
+   3                sensibilidade  63.7% (619 lesões) | FP/imagem com lesão 1.07 | normais: 2.23 FP/imagem, 86% com caixa (n=79)
+   4                sensibilidade  66.2% (195 lesões) | FP/imagem com lesão 1.46 | normais: 2.00 FP/imagem, 83% com caixa (n=12)
+   densa (3-4)      sensibilidade  64.3% (814 lesões) | FP/imagem com lesão 1.18 | normais: 2.20 FP/imagem, 86% com caixa (n=91)
+   não densa (1-2)  sensibilidade  66.9% (631 lesões) | FP/imagem com lesão 1.06 | normais: 0.90 FP/imagem, 51% com caixa (n=39)
