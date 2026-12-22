@@ -6,6 +6,14 @@ não deve ser usada. **Não emite diagnóstico** — a decisão é sempre do rad
 
 > ⚠️ **Protótipo de pesquisa, sem registro na ANVISA. Não usar para decisão clínica.**
 
+## Equipe
+
+Projeto de pesquisa de estudantes do **Colégio Militar de Manaus**: **Emanuelle Soares de Brito e Souza**,
+**Manuella Chaves Costa da Cruz**, **Raquel Aguiar do Valle** e **Jadson Gabriel Ramos Figueira**, com orientação
+do Prof. Roberto Alexandre Alves Barbosa Filho e coorientação da Profa. Ada Jamile Gomes de Oliveira. As decisões do
+projeto foram tomadas em reuniões da equipe; os commits foram enviados pela conta do orientador, e parte do código
+foi escrita com apoio de um assistente de IA (Claude). Detalhes e registro das decisões em [`AUTORIA.md`](AUTORIA.md).
+
 ## O que faz
 
 | Saída | Como |

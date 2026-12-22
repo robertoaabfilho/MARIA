@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Se usar este software, cite-o conforme abaixo."
+title: "MARIA: Modelo de Análise Radiomamográfica por Inteligência Artificial"
+type: software
+authors:
+  - family-names: "Souza"
+    given-names: "Emanuelle Soares de Brito e"
+    affiliation: "Colégio Militar de Manaus"
+  - family-names: "Cruz"
+    given-names: "Manuella Chaves Costa da"
+    affiliation: "Colégio Militar de Manaus"
+  - family-names: "Valle"
+    given-names: "Raquel Aguiar do"
+    affiliation: "Colégio Militar de Manaus"
+  - family-names: "Figueira"
+    given-names: "Jadson Gabriel Ramos"
+    affiliation: "Colégio Militar de Manaus"
+  - family-names: "Barbosa Filho"
+    given-names: "Roberto Alexandre Alves"
+    affiliation: "Colégio Militar de Manaus"
+  - family-names: "Oliveira"
+    given-names: "Ada Jamile Gomes de"
+    affiliation: "Colégio Militar de Manaus"
+repository-code: "https://github.com/robertoaabfilho/MARIA"
+license: MIT
+date-released: "2026-11-20"
+keywords:
+  - mamografia
+  - câncer de mama
+  - aprendizado profundo
+  - apoio à decisão

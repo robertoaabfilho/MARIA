@@ -1,0 +1,59 @@
+# Autoria e forma de trabalho
+
+O MARIA é um projeto de pesquisa de estudantes do ensino médio do **Colégio Militar de Manaus (CMM)**,
+desenvolvido no Núcleo de Apoio à Pesquisa (NAP) do colégio.
+
+## Equipe
+
+| Nome | Papel |
+|---|---|
+| Emanuelle Soares de Brito e Souza | Estudante pesquisadora |
+| Manuella Chaves Costa da Cruz | Estudante pesquisadora |
+| Raquel Aguiar do Valle | Estudante pesquisadora |
+| Jadson Gabriel Ramos Figueira | Estudante pesquisador |
+| Roberto Alexandre Alves Barbosa Filho | Orientador |
+| Ada Jamile Gomes de Oliveira | Coorientadora |
+
+## Como o projeto foi desenvolvido
+
+- **As decisões de pesquisa foram tomadas em reuniões da equipe** (estudantes, orientador e coorientadora): a
+  pergunta de pesquisa, o que testar, quais resultados aceitar ou descartar, os próximos passos e as mudanças de rumo
+  registradas abaixo.
+- **Os commits estão na conta do orientador.** As alterações discutidas nas reuniões foram implementadas e enviadas
+  ao GitHub pela conta dele. Por isso o histórico do repositório não mostra a participação das estudantes e do
+  estudante; ela está registrada nesta página e no diário de bordo do projeto.
+- **Uso de assistente de IA.** Parte do código e da documentação foi escrita com apoio do Claude (Anthropic), a
+  partir das decisões da equipe. Os commits feitos com esse apoio estão marcados com `Co-Authored-By: Claude`.
+  O assistente escreveu e revisou código; as escolhas de pesquisa, a interpretação dos resultados e a decisão do
+  que entra no projeto foram da equipe.
+- **Treinamento e testes** foram executados no equipamento do NAP do CMM.
+
+## Registro das principais decisões
+
+Cada linha liga uma decisão da equipe às alterações que a implementaram (o código entre parênteses identifica o
+commit no histórico do GitHub). As datas de reunião e os detalhes estão no diário de bordo.
+
+| Reunião | Decisão da equipe | Alterações no repositório |
+|---|---|---|
+| _[data]_ | Classificar patologia e tipo de achado com modelos separados por tipo de imagem (recorte, mamografia completa, duas vistas) | 21/09/2026: primeira versão (`Add files via upload`, `d4cd65b` e seguintes) |
+| _[data]_ | Transformar o MARIA em ferramenta de **apoio à priorização** (não diagnóstico): probabilidade calibrada, incerteza, mapa de calor e aviso de imagem que não deve ser usada | 19/11/2026: `Saída calibrada, incerteza, prioridade, qualidade, mapas de calor e versão do modelo` (`74d09c1`) |
+| _[data]_ | Proteger dados de pacientes (LGPD) e analisar o desempenho por subgrupos | 19/11/2026: `LGPD, subgrupos, calibração local e testes automatizados` (`cdc77cc`) |
+| _[data]_ | Permitir que o radiologista marque a lesão na tela | 19/11/2026: `Marcação de lesões pelo radiologista na tela` (`707ae7e`) |
+| _[data]_ | Receber exames direto do PACS do hospital | 19/11/2026: `Integração com PACS: nó DICOM (C-STORE)` (`fe82b0a`) |
+| _[data]_ | Planilha do médico mais simples, com o par CC/MLO definido pelo achado que o modelo prevê | 19/11/2026: `Planilha ...` (`b85f881`, `d47dba8`, `c894889`) |
+| _[data]_ | Adotar um codificador pré-treinado em mamografias (Mammo-CLIP) para densidade e patologia | 19–20/11/2026: `Patologia: adota o modelo...` (`2552fbd`), `Densidade: adota o codificador do Mammo-CLIP` (`af4ed14`) |
+| _[data]_ | Validar em uma base externa de mamografia digital (CMMD), sem usá-la no treino | 20/11/2026: `Patologia: recorte treinado com CBIS + CDD-CESM...; validação externa no CMMD` (`569fe28`) |
+| _[data]_ | Combinar o MARIA com o GMIC (NYU) na prioridade da mama | 20/11/2026: `Prioridade da mama: híbrido GMIC (NYU, opcional) + MARIA` (`f0d4c8e`) |
+| _[data]_ | Permitir retreino com anotações do usuário, com modo sombra e aprovação | 20/11/2026: `Página Anotações e retreino...` (`784fbd3`) |
+
+## A partir de agora
+
+- As estudantes e o estudante passam a ser colaboradores do repositório e enviam alterações pelas próprias contas.
+- Alterações decididas em reunião levam, no fim da mensagem do commit, os estudantes como coautores
+  (`Co-authored-by: Nome <e-mail da conta no GitHub>`) e a data da reunião.
+- Um resumo de cada reunião fica em [`docs/reunioes/`](docs/reunioes/) (modelo em
+  [`docs/reunioes/MODELO.md`](docs/reunioes/MODELO.md)).
+
+## Como citar
+
+Use os dados do arquivo [`CITATION.cff`](CITATION.cff) (botão "Cite this repository" no GitHub).
