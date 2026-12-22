@@ -35,6 +35,7 @@ commit no histórico do GitHub). As datas de reunião e os detalhes estão no di
 
 | Reunião | Decisão da equipe | Alterações no repositório |
 |---|---|---|
+| 29/04/2026 ([registro](docs/reunioes/2026-04-29.md)) | Início: projeto novo das estudantes (não é continuação do Minerva); definir o foco; estudar câncer de mama; levantar as bases de mamografia do TCIA (orientação da coorientadora, **Profa. Ada**) | Anterior ao repositório |
 | _[data]_ | Classificar patologia e tipo de achado com modelos separados por tipo de imagem (recorte, mamografia completa, duas vistas) | 21/09/2026: primeira versão (`Add files via upload`, `d4cd65b` e seguintes) |
 | _[data]_ | Transformar o MARIA em ferramenta de **apoio à priorização** (não diagnóstico): probabilidade calibrada, incerteza, mapa de calor e aviso de imagem que não deve ser usada | 19/11/2026: `Saída calibrada, incerteza, prioridade, qualidade, mapas de calor e versão do modelo` (`74d09c1`) |
 | _[data]_ | Proteger dados de pacientes (LGPD) e analisar o desempenho por subgrupos | 19/11/2026: `LGPD, subgrupos, calibração local e testes automatizados` (`cdc77cc`) |
