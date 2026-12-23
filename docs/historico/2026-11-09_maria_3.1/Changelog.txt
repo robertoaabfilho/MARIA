@@ -1,0 +1,7 @@
+---- Maria 3.1 ----
+
+- Adicionada função de escolha de pasta a ser usada pelo programa ao iniciá-lo
+- Adicionada função de escolha de salvamento do resultado em .csv
+- Corrigido o bug que gerava os resultados em apenas uma célula
+
+---- Fim ----
