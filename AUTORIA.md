@@ -57,12 +57,14 @@ aprovação do orientador). As datas de reunião e os detalhes estão no diário
 | 20/11/2026 | Combinar o MARIA com o GMIC (NYU) na prioridade da mama (o orientador perguntou se valia trocar o detector pelo GMIC; o Claude propôs somar os dois, e o **orientador** aprovou) | 20/11/2026: `Prioridade da mama: híbrido GMIC (NYU, opcional) + MARIA` (`f0d4c8e`) |
 | _[data]_ | Permitir retreino com anotações do usuário (proposta do **orientador**); o modo sombra, a medição e a calibração por mama, a fila de casos e o monitoramento foram propostos pelo Claude e aprovados pelo **orientador** (20/11/2026) | 20/11/2026: `Página Anotações e retreino...` (`784fbd3`) |
 | _[data]_ | Ter um **painel** (dashboard) para usar o MARIA sem linha de comando: classificar, ver os resultados e as imagens, revisar e anotar (proposta do **Jadson**) | Painel já na linha de base de 19/11/2026 (`dbfd606`) |
-| antes de 19/11/2026; lista organizada em 01/12/2026 ([registro](docs/reunioes/2026-12-01.md)) | Melhorias do painel: botão Classificar em destaque e ir para os resultados, barra de progresso por imagem, gráficos que abrem e recolhem, legenda e zoom nas imagens (ideias do **Jadson** e da **Manuella**, levadas pelo orientador ao Claude Code em 19/11) | 19–20/11/2026: `697f38f`, `6d5e40d`, `9fa2b18`; outras sugestões pendentes |
+| antes de 19/11/2026; lista organizada em 01/12/2026 ([registro](docs/reunioes/2026-12-01.md)) | Melhorias do painel: botão Classificar em destaque e ir para os resultados, barra de progresso por imagem, gráficos que abrem e recolhem, legenda e zoom nas imagens (ideias do **Jadson** e da **Manuella**, levadas pelo orientador ao Claude Code em 19/11) | 19–20/11/2026: `697f38f`, `6d5e40d`, `9fa2b18`; 24/12/2026: **`40b6cb0`**, escolher a pasta e abrir sozinho os resultados, **implementado e enviado pelo próprio Jadson** |
 | _[data]_ (várias semanas) ([registro](docs/reunioes/2026-12-01.md)) | Montar o protótipo do MARIA num Raspberry Pi, da instalação do sistema à do MARIA 3.0 (trabalho do **Jadson**) | Fora do repositório |
 | 03/12/2026 ([registro](docs/reunioes/2026-12-03.md)) | Histórico da paciente: uma "pasta" com os exames anteriores, porque a mamografia é exame de rotina (proposta da **Raquel**) | Em estudo (ainda não implementado) |
 
 ## A partir de agora
 
+- Desde 24/12/2026, os estudantes também enviam alterações pelas próprias contas: o primeiro foi o **Jadson**
+  (commit `40b6cb0`, melhorias do painel).
 - As estudantes e o estudante passam a ser colaboradores do repositório e enviam alterações pelas próprias contas.
 - Alterações decididas em reunião levam, no fim da mensagem do commit, os estudantes como coautores
   (`Co-authored-by: Nome <e-mail da conta no GitHub>`) e a data da reunião.

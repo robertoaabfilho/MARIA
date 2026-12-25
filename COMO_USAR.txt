@@ -203,8 +203,12 @@
                                mais lesões, mas marca mais caixas falsas. Veja os números na seção 12.
 
  PÁGINA "Executar"
-   a) Pasta de imagens: digite (ou cole) o caminho da pasta, por exemplo C:\Exames\paciente1.
-      Use "Pasta acima" e a lista "Subpastas" para navegar. O MARIA procura também nas subpastas.
+   a) Pasta de imagens: clique em "Escolher pasta" para abrir a janela de seleção de pastas, ou digite
+      (ou cole) o caminho da pasta, por exemplo C:\Exames\paciente1. Use "Pasta acima" e a lista
+      "Subpastas" para navegar. O MARIA procura também nas subpastas.
+      A janela de "Escolher pasta" abre no computador que está rodando o MARIA. Se você usa o painel
+      pelo navegador de OUTRO computador (ou o MARIA roda num computador sem tela, como o Raspberry Pi
+      sem monitor), digite o caminho.
    b) Planilha do médico (opcional, veja a seção 9):
         - "Carregar planilha (CSV)": abre um CSV feito no Excel ou em outro programa.
         - "Gerar a partir da pasta": cria um rascunho com uma linha por paciente, lado e vista, a
@@ -220,7 +224,9 @@
       "Adicionar à planilha". As caixas já marcadas aparecem em verde.
    d) Clique em "Classificar" (botão grande, no centro). A barra de progresso mostra qual imagem está
       sendo analisada (ex.: "Mamografias completas: imagem 3 de 11") e o log aparece logo abaixo. No
-      fim, clique em "Ver os resultados" (ou escolha a página Resultados na barra lateral).
+      fim, o painel abre sozinho a página Resultados. Se a classificação der erro, ele fica na página
+      Executar, mostrando o log. Ao voltar para Executar, o resumo da última classificação continua lá,
+      com o botão "Ver os resultados".
       A planilha editada continua lá quando você volta para a página Executar.
 
  PÁGINA "Resultados"
