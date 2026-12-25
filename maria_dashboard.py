@@ -1494,6 +1494,35 @@ def grafico_agrupado(les, x_campo, x_ordem, x_titulo, nome_x, campo, conf, escal
 # página "Executar": imagens e planilha, resultados, anotações e retreino
 # -----------------------------------------------------------------------------
 
+CODIGO_DIALOGO = """
+import sys, tkinter as tk
+from tkinter import filedialog
+root = tk.Tk()
+root.withdraw()
+root.attributes('-topmost', True)
+print(filedialog.askdirectory(parent=root, initialdir=sys.argv[1], title='Escolha a pasta das mamografias') or '')
+"""
+
+
+def pasta_digitada():
+    st.session_state.pasta_img = st.session_state.campo_pasta
+
+
+def escolher_pasta():
+    # o diálogo roda em outro processo: o tkinter costuma falhar dentro do Streamlit
+    r = subprocess.run([sys.executable, "-c", CODIGO_DIALOGO, st.session_state.pasta_img], capture_output=True,
+                       text=True, encoding="utf-8", errors="replace",
+                       env={**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"})
+    if r.returncode != 0:
+        st.session_state.erro_dialogo = r.stderr.strip()[-800:]
+    elif r.stdout.strip():                       # vazio = cancelado, mantém a pasta atual
+        st.session_state.pasta_img = str(Path(r.stdout.strip()))
+
+
+def pasta_acima():
+    st.session_state.pasta_img = str(Path(st.session_state.pasta_img).expanduser().parent)
+
+
 def pagina_executar():
     # controles que só fazem sentido ao executar (aparecem na barra lateral só nesta página)
     st.sidebar.divider()
@@ -1518,14 +1547,14 @@ def pagina_executar():
                                     "python config/baixar_gmic.py."))
     # ---- pasta de imagens ----
     st.subheader("Pasta de imagens")
+    st.session_state.campo_pasta = st.session_state.pasta_img     # a caixa sempre mostra a pasta atual
     with st.container(horizontal=True, vertical_alignment="bottom"):
-        texto = st.text_input("Pasta com as imagens (PNG, JPG ou DICOM; busca também nas subpastas)",
-                              value=st.session_state.pasta_img, key="campo_pasta")
-        if st.button("Pasta acima", icon=":material/arrow_upward:", key="pasta_acima"):
-            st.session_state.pasta_img = str(Path(texto).expanduser().parent)
-            st.rerun()
-    if texto != st.session_state.pasta_img:
-        st.session_state.pasta_img = texto
+        st.text_input("Pasta com as imagens (PNG, JPG ou DICOM; busca também nas subpastas)",
+                      key="campo_pasta", on_change=pasta_digitada)
+        st.button("Escolher pasta", icon=":material/folder_open:", key="escolher_pasta", on_click=escolher_pasta)
+        st.button("Pasta acima", icon=":material/arrow_upward:", key="pasta_acima", on_click=pasta_acima)
+    if "erro_dialogo" in st.session_state:
+        st.error(f"Não consegui abrir a janela de seleção:\n\n{st.session_state.pop('erro_dialogo')}")
     atual = Path(st.session_state.pasta_img).expanduser()
 
     n_img = 0
@@ -1735,9 +1764,9 @@ def pagina_executar():
                                         if "versao_modelo" in df and df["versao_modelo"].notna().any() else "",
                                         "resultado": csv_saida.name,
                                         "sha256_resultado": auditoria.sha256_arquivo(csv_saida)})
-            st.success("Pronto! A classificação terminou.", icon=":material/check_circle:")
-            botao_resultados()
         st.session_state.resultado = resultado
+        if resultado["df"] is not None:          # deu certo: abre a página Resultados (com erro, fica para ver o log)
+            st.switch_page(PAGINA_RESULTADOS)
     elif st.session_state.get("resultado"):
         mostrar_ultima_classificacao(st.session_state.resultado)
 
